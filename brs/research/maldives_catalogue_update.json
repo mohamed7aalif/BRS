@@ -1,0 +1,2563 @@
+{
+  "Anarhynchus alexandrinus": {
+    "name": {
+      "dhivehi_latin": "Kiru bondana",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kiru bondana"
+        ]
+      },
+      "dhivehi_name": "ކިރު ބޮނޑަނަ"
+    },
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Reported October to February in the historical survey. OCPP also lists it as an uncommon widespread wader.",
+      "source": "Ash & Shafeeg (1995), PDF p. 6",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=6"
+    }
+  },
+  "Anarhynchus leschenaultii": {
+    "name": {
+      "dhivehi_latin": "Valu bondana/ Valu bon'dana",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Valu bondana",
+          "Valu bon'dana"
+        ]
+      },
+      "dhivehi_name": "ވަލު ބޮނޑަނަ / ވަލު ބޮނޑަނަ"
+    }
+  },
+  "Anarhynchus mongolus": {
+    "name": {
+      "dhivehi_latin": "Bon'dana",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bon'dana"
+        ]
+      },
+      "dhivehi_name": "ބޮނޑަނަ"
+    }
+  },
+  "Ardea coromanda": {
+    "name": {
+      "dhivehi_latin": "Iruvaihudhu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Iruvaihudhu"
+        ]
+      },
+      "dhivehi_name": "އިރުވައިހުދު"
+    },
+    "location": {
+      "text": "Historical sightings: Malé; Mulah, Meemu Atoll; Kadhdhoo and Maandhoo, Laamu Atoll The regional Cattle Egret account used Bubulcus ibis before the split and reported these locations, including 1993 sightings in Meemu and Laamu.",
+      "source": "Ash & Shafeeg (1995), PDF p. 9",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=9"
+    },
+    "ebird": {
+      "text": "eBird report from Hithaadhoo, Gaafu Alifu on 16 October 2026.",
+      "source": "eBird Maldives, screenshot row 23",
+      "url": "https://ebird.org/region/MV/bird-list"
+    }
+  },
+  "Ardeola grayii": {
+    "name": {
+      "dhivehi_latin": "Huvadhoo raabondhi/ Raabondhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Huvadhoo raabondhi",
+          "Raabondhi"
+        ]
+      },
+      "dhivehi_name": "ހުވަދޫ ރާބޮނދި / ރާބޮނދި"
+    }
+  },
+  "Botaurus cinnamomeus": {
+    "name": {
+      "dhivehi_latin": "Kuda raabondhi/ Raabondhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kuda raabondhi",
+          "Raabondhi"
+        ]
+      },
+      "dhivehi_name": "ކުޑަ ރާބޮނދި / ރާބޮނދި"
+    }
+  },
+  "Botaurus flavicollis": {
+    "name": {
+      "dhivehi_latin": "Kalhu raabondhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kalhu raabondhi"
+        ]
+      },
+      "dhivehi_name": "ކަޅު ރާބޮނދި"
+    }
+  },
+  "Botaurus sinensis": {
+    "name": {
+      "dhivehi_latin": "Dhon raabon'dhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhon raabon'dhi"
+        ]
+      },
+      "dhivehi_name": "ދޮން ރާބޮނދި"
+    }
+  },
+  "Buteo buteo": {
+    "name": {
+      "dhivehi_latin": "Baazu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Baazu"
+        ]
+      },
+      "dhivehi_name": "ބާޒު"
+    },
+    "location": {
+      "text": "Unconfirmed identity: No records of it found with a confirmed species identity in the sources reviewed. Historical buzzards were reported from Addu, but Anderson & Shimal could not confirm them as Common Buzzard.",
+      "source": "Anderson & Shimal (2020), PDF p. 20",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=20"
+    },
+    "location_not_found": true
+  },
+  "Butorides atricapilla": {
+    "name": {
+      "dhivehi_latin": "Dhivehi raabon'dhi/ Raabon;dhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhivehi raabon'dhi",
+          "Raabon;dhi"
+        ]
+      },
+      "dhivehi_name": "ދިވެހި ރާބޮނދި / ރާބޮނދި"
+    }
+  },
+  "Chroicocephalus brunnicephalus": {
+    "name": {
+      "dhivehi_latin": "Gohorukey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Gohorukey"
+        ]
+      },
+      "dhivehi_name": "ގޮހޮރުކޭ"
+    },
+    "location": {
+      "text": "Locally caught captives: Malé; Fuvahmulah Captured birds photographed in 1981 and 1983, respectively.",
+      "source": "Ash & Shafeeg (1995), PDF p. 7",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=7"
+    }
+  },
+  "Larus fuscus": {
+    "name": {
+      "dhivehi_latin": "Gohorukey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Gohorukey"
+        ]
+      },
+      "dhivehi_name": "ގޮހޮރުކޭ"
+    }
+  },
+  "Lymnocryptes minimus": {
+    "name": {
+      "dhivehi_latin": "Onna ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Onna ilolhi"
+        ]
+      },
+      "dhivehi_name": "އޮންނަ އިލޮޅި"
+    }
+  },
+  "Motacilla flava": {
+    "name": {
+      "dhivehi_latin": "Reendhoo fenfoa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Reendhoo fenfoa dhooni"
+        ]
+      },
+      "dhivehi_name": "ރީނދޫ ފެންފޮއި ދޫނި"
+    }
+  },
+  "Pernis ptilorhynchus": {
+    "name": {
+      "dhivehi_latin": "Maamui baazu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Maamui baazu"
+        ]
+      },
+      "dhivehi_name": "މާމުއި ބާޒު"
+    }
+  },
+  "Acridotheres tristis": {
+    "name": {
+      "dhivehi_latin": "Maina",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Maina"
+        ]
+      },
+      "dhivehi_name": "މައިނާ"
+    }
+  },
+  "Anarhynchus atrifrons": {
+    "name": {
+      "dhivehi_latin": "Bon'dana",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bon'dana"
+        ]
+      },
+      "dhivehi_name": "ބޮނޑަނަ"
+    },
+    "location": {
+      "text": "Historical subspecies record: Dhidhdhoo, Haa Alifu Atoll One reported 6 May 1984 in the historical account under Charadrius mongolus atrifrons. The nominate mongolus split must be considered for older group records.",
+      "source": "Ash & Shafeeg (1995), PDF p. 6",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=6"
+    },
+    "ebird": {
+      "text": "eBird report from Landaa Giraavaru Finolhu, Baa Atoll on 10 October 2026.",
+      "source": "eBird Maldives, screenshot row 27",
+      "url": "https://ebird.org/region/MV/bird-list"
+    }
+  },
+  "Anas acuta": {
+    "name": {
+      "dhivehi_latin": "Ilifathi reyru",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Ilifathi reyru"
+        ]
+      },
+      "dhivehi_name": "އިލިފަތި ރޭރު"
+    }
+  },
+  "Anas crecca": {
+    "name": {
+      "dhivehi_latin": "Kurehi reyru",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kurehi reyru"
+        ]
+      },
+      "dhivehi_name": "ކުރެހި ރޭރު"
+    },
+    "location": {
+      "text": "Historical sightings: Malé; Baa, Shaviyani and Addu atolls Published as Common Teal, specifically Anas crecca crecca. The source gives October for the Addu report.",
+      "source": "Ash & Shafeeg (1995), PDF p. 3",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=3"
+    }
+  },
+  "Anous stolidus": {
+    "name": {
+      "dhivehi_latin": "Maaran'ga",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Maaran'ga"
+        ]
+      },
+      "dhivehi_name": "މާރަނގަ"
+    }
+  },
+  "Anthus cervinus": {
+    "name": {
+      "dhivehi_latin": "Mushi fenfoa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Mushi fenfoa dhooni"
+        ]
+      },
+      "dhivehi_name": "މުށި ފެންފޮއި ދޫނި"
+    }
+  },
+  "Anthus trivialis": {
+    "name": {
+      "dhivehi_latin": "Dhon fenfoa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhon fenfoa dhooni"
+        ]
+      },
+      "dhivehi_name": "ދޮން ފެންފޮއި ދޫނި"
+    }
+  },
+  "Apus affinis": {
+    "name": {
+      "dhivehi_latin": "Forikey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Forikey"
+        ]
+      },
+      "dhivehi_name": "ފޮރިކޭ"
+    }
+  },
+  "Apus apus": {
+    "name": {
+      "dhivehi_latin": "Forikey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Forikey"
+        ]
+      },
+      "dhivehi_name": "ފޮރިކޭ"
+    }
+  },
+  "Apus pallidus": {
+    "name": {
+      "dhivehi_latin": "Forikey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Forikey"
+        ]
+      },
+      "dhivehi_name": "ފޮރިކޭ"
+    },
+    "location": {
+      "text": "Historical record: Addu Atoll Reports on 3 October 1970 and 20 September 1975. The authors accepted the species based on the 1975 bird examined in hand.",
+      "source": "Anderson & Shimal (2020), PDF p. 11",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=11"
+    }
+  },
+  "Ardea alba": {
+    "name": {
+      "dhivehi_latin": "Laganaa/ Lagana",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Laganaa",
+          "Lagana"
+        ]
+      },
+      "dhivehi_name": "ލަގަނާ / ލަގަނަ"
+    }
+  },
+  "Ardea cinerea": {
+    "name": {
+      "dhivehi_latin": "Alhi maakanaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Alhi maakanaa"
+        ]
+      },
+      "dhivehi_name": "އަޅި މާކަނާ"
+    }
+  },
+  "Ardea purpurea": {
+    "name": {
+      "dhivehi_latin": "Dhanbu maakanaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhanbu maakanaa"
+        ]
+      },
+      "dhivehi_name": "ދަނބު މާކަނާ"
+    }
+  },
+  "Ardenna carneipes": {
+    "name": {
+      "dhivehi_latin": "Maa hoagulhaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Maa hoagulhaa"
+        ]
+      },
+      "dhivehi_name": "މާ ހޯގުޅާ"
+    }
+  },
+  "Ardenna pacifica": {
+    "name": {
+      "dhivehi_latin": "Bon'dhu hoagulhaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bon'dhu hoagulhaa"
+        ]
+      },
+      "dhivehi_name": "ބޮޑު ހޯގުޅާ"
+    }
+  },
+  "Arenaria interpres": {
+    "name": {
+      "dhivehi_latin": "Rathafai",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Rathafai"
+        ]
+      },
+      "dhivehi_name": "ރަތަފައި"
+    }
+  },
+  "Aythya fuligula": {
+    "name": {
+      "dhivehi_latin": "Odi reyru",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Odi reyru"
+        ]
+      },
+      "dhivehi_name": "އޮޑި ރޭރު"
+    },
+    "location": {
+      "text": "Historical record: Malé Listed as a winter visitor with a Malé record. The same account mentions a separate captive photo with no date or locality.",
+      "source": "Ash & Shafeeg (1995), PDF p. 3",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=3"
+    }
+  },
+  "Aythya nyroca": {
+    "name": {
+      "dhivehi_latin": "Rathu reyru",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Rathu reyru"
+        ]
+      },
+      "dhivehi_name": "ރަތު ރޭރު"
+    },
+    "location": {
+      "text": "Historical sightings: Maandhoo, Laamu Atoll; Gan, Addu Atoll Two reported at Maandhoo on 10 November 1993 and an earlier November record on Gan.",
+      "source": "Ash & Shafeeg (1995), PDF p. 3",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=3"
+    }
+  },
+  "Botaurus stellaris": {
+    "name": {
+      "dhivehi_latin": "Ran raabon'dhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Ran raabon'dhi"
+        ]
+      },
+      "dhivehi_name": "ރަން ރާބޮނދި"
+    },
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Great Bittern sightings on three days between October and December.",
+      "source": "Ash & Shafeeg (1995), PDF p. 10",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=10"
+    }
+  },
+  "Calidris ferruginea": {
+    "name": {
+      "dhivehi_latin": "Bon'dana Ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bon'dana Ilolhi"
+        ]
+      },
+      "dhivehi_name": "ބޮނޑަނަ އިލޮޅި"
+    }
+  },
+  "Charadrius hiaticula": {
+    "name": {
+      "dhivehi_latin": "Agothi bondana",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Agothi bondana"
+        ]
+      },
+      "dhivehi_name": "އަގޮތި ބޮނޑަނަ"
+    }
+  },
+  "Chroicocephalus ridibundus": {
+    "name": {
+      "dhivehi_latin": "Boakalhu gohorukey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Boakalhu gohorukey"
+        ]
+      },
+      "dhivehi_name": "ބޯކަޅު ގޮހޮރުކޭ"
+    },
+    "location": {
+      "text": "Published records: Malé; Gan, Addu Atoll Captured birds from Malé were photographed in 1981 and 1983. An earlier report came from Gan.",
+      "source": "Ash & Shafeeg (1995), PDF p. 7",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=7"
+    }
+  },
+  "Circus aeruginosus": {
+    "name": {
+      "dhivehi_latin": "Ehan'dha",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Ehan'dha"
+        ]
+      },
+      "dhivehi_name": "އެހަނދަ"
+    }
+  },
+  "Circus macrourus": {
+    "name": {
+      "dhivehi_latin": "Hudhu ehan'dhaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Hudhu ehan'dhaa"
+        ]
+      },
+      "dhivehi_name": "ހުދު އެހަނދާ"
+    },
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll; Lhaviyani Atoll; northern atolls Published as a winter visitor from October to February.",
+      "source": "Ash & Shafeeg (1995), PDF p. 8",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=8"
+    }
+  },
+  "Circus pygargus": {
+    "name": {
+      "dhivehi_latin": "Valu ehan'dha",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Valu ehan'dha"
+        ]
+      },
+      "dhivehi_name": "ވަލު އެހަނދަ"
+    },
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll; northern atolls Historical winter reports include birds identified as Montagu's Harrier alongside unidentified ringtails.",
+      "source": "Ash & Shafeeg (1995), PDF p. 8",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=8"
+    }
+  },
+  "Columba livia": {
+    "name": {
+      "dhivehi_latin": "Kotharu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kotharu"
+        ]
+      },
+      "dhivehi_name": "ކޮތަރު"
+    }
+  },
+  "Corvus splendens": {
+    "name": {
+      "dhivehi_latin": "Kaalhu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kaalhu"
+        ]
+      },
+      "dhivehi_name": "ކާޅު"
+    }
+  },
+  "Delichon urbicum": {
+    "name": {
+      "dhivehi_latin": "Rammathi forikey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Rammathi forikey"
+        ]
+      },
+      "dhivehi_name": "ރަށްމަތީ ފޮރިކޭ"
+    }
+  },
+  "Dromas ardeola": {
+    "name": {
+      "dhivehi_latin": "Female: Theyravaa/ Male: Moalha Lunbo",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Female: Theyravaa",
+          "Male: Moalha Lunbo"
+        ]
+      },
+      "dhivehi_name": "އަންހެން: ތޭރަވާ / ފިރިހެން: މޯޅަ ލުނބޯ"
+    }
+  },
+  "Egretta garzetta": {
+    "name": {
+      "dhivehi_latin": "Kuda laganaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kuda laganaa"
+        ]
+      },
+      "dhivehi_name": "ކުޑަ ލަގަނާ"
+    }
+  },
+  "Egretta gularis": {
+    "name": {
+      "dhivehi_latin": "Bodu Raabon'dhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bodu Raabon'dhi"
+        ]
+      },
+      "dhivehi_name": "ބޮޑު ރާބޮނދި"
+    }
+  },
+  "Elanus caeruleus": {
+    "name": {
+      "dhivehi_latin": "Fiyakalhu baazu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Fiyakalhu baazu"
+        ]
+      },
+      "dhivehi_name": "ފިޔަކަޅު ބާޒު"
+    }
+  },
+  "Eudynamys scolopaceus": {
+    "name": {
+      "dhivehi_latin": "Koveli",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Koveli"
+        ]
+      },
+      "dhivehi_name": "ކޮވެލި"
+    }
+  },
+  "Falco amurensis": {
+    "name": {
+      "dhivehi_latin": "Amur surumuthi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Amur surumuthi"
+        ]
+      },
+      "dhivehi_name": "އަމުރު ސުރުމުތި"
+    }
+  },
+  "Falco naumanni": {
+    "name": {
+      "dhivehi_latin": "Rai surumuthi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Rai surumuthi"
+        ]
+      },
+      "dhivehi_name": "ރަތް ސުރުމުތި"
+    },
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Reported in small numbers between October and February.",
+      "source": "Ash & Shafeeg (1995), PDF p. 8",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=8"
+    }
+  },
+  "Falco subbuteo": {
+    "name": {
+      "dhivehi_latin": "Surumuthi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Surumuthi"
+        ]
+      },
+      "dhivehi_name": "ސުރުމުތި"
+    }
+  },
+  "Falco tinnunculus": {
+    "name": {
+      "dhivehi_latin": "Surumuthi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Surumuthi"
+        ]
+      },
+      "dhivehi_name": "ސުރުމުތި"
+    }
+  },
+  "Fregata ariel": {
+    "name": {
+      "dhivehi_latin": "Hoara",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Hoara"
+        ]
+      },
+      "dhivehi_name": "ހޯރަ"
+    }
+  },
+  "Fregata minor": {
+    "name": {
+      "dhivehi_latin": "Maa hoara/ Maahoara",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Maa hoara",
+          "Maahoara"
+        ]
+      },
+      "dhivehi_name": "މާ ހޯރަ / މާހޯރަ"
+    }
+  },
+  "Fulica atra": {
+    "name": {
+      "dhivehi_latin": "Salvaa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Salvaa dhooni"
+        ]
+      },
+      "dhivehi_name": "ސަލްވާ ދޫނި"
+    },
+    "location": {
+      "text": "Locally caught captive: Baa Atoll One captured bird was photographed in 1981.",
+      "source": "Ash & Shafeeg (1995), PDF p. 4",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=4"
+    }
+  },
+  "Gallicrex cinerea": {
+    "name": {
+      "dhivehi_latin": "Kulhi kukulhu/ Valu kukulhu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kulhi kukulhu",
+          "Valu kukulhu"
+        ]
+      },
+      "dhivehi_name": "ކުޅި ކުކުޅު / ވަލު ކުކުޅު"
+    }
+  },
+  "Gallinula chloropus": {
+    "name": {
+      "dhivehi_latin": "Kulhi Kan'bili",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kulhi Kan'bili"
+        ]
+      },
+      "dhivehi_name": "ކުޅި ކަނބިލި"
+    }
+  },
+  "Gallus gallus": {
+    "name": {
+      "dhivehi_latin": "Kukulhu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kukulhu"
+        ]
+      },
+      "dhivehi_name": "ކުކުޅު"
+    }
+  },
+  "Gelochelidon nilotica": {
+    "name": {
+      "dhivehi_latin": "Kanifulhu dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kanifulhu dhooni"
+        ]
+      },
+      "dhivehi_name": "ކަނިފުޅު ދޫނި"
+    }
+  },
+  "Himantopus himantopus": {
+    "name": {
+      "dhivehi_latin": "Theyravaa ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Theyravaa ilolhi"
+        ]
+      },
+      "dhivehi_name": "ތޭރަވާ އިލޮޅި"
+    }
+  },
+  "Hirundo rustica": {
+    "name": {
+      "dhivehi_latin": "Gasmathi forikey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Gasmathi forikey"
+        ]
+      },
+      "dhivehi_name": "ގަސްމަތީ ފޮރިކޭ"
+    }
+  },
+  "Hydroprogne caspia": {
+    "name": {
+      "dhivehi_latin": "Miyaremu dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Miyaremu dhooni"
+        ]
+      },
+      "dhivehi_name": "މިޔަރެމު ދޫނި"
+    }
+  },
+  "Ichthyaetus ichthyaetus": {
+    "name": {
+      "dhivehi_latin": "Gohorukey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Gohorukey"
+        ]
+      },
+      "dhivehi_name": "ގޮހޮރުކޭ"
+    },
+    "location": {
+      "text": "Locally caught captive: Laamu Atoll A near-adult captured in 1983 was photographed under the name Great Black-headed Gull.",
+      "source": "Ash & Shafeeg (1995), PDF p. 7",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=7"
+    }
+  },
+  "Ichthyaetus leucophthalmus": {
+    "name": {
+      "dhivehi_latin": "Loahudhu gohorukey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Loahudhu gohorukey"
+        ]
+      },
+      "dhivehi_name": "ލޯހުދު ގޮހޮރުކޭ"
+    },
+    "location": {
+      "text": "National occurrence evidence: No records of it found at a specific Maldives location in the sources reviewed. A locally captured bird was photographed in 1983. The claimed 1879 specimen locality has been questioned.",
+      "source": "Anderson & Shimal (2020), PDF p. 11",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=11"
+    },
+    "location_not_found": true
+  },
+  "Limosa limosa": {
+    "name": {
+      "dhivehi_latin": "Edhunga Ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Edhunga Ilolhi"
+        ]
+      },
+      "dhivehi_name": "އެދުންގަ އިލޮޅި"
+    },
+    "location": {
+      "text": "Locally caught captives: Malé; Thulaadhoo, Baa Atoll A bird was caught in Malé in 1980. Another was photographed on Thulaadhoo in May 2001 after being caught there the previous year.",
+      "source": "Anderson (2007), PDF p. 3",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c20fa06aa4a99cdd8d72c83/1545665031224/Anderson-Maldives.pdf#page=3"
+    }
+  },
+  "Merops apiaster": {
+    "name": {
+      "dhivehi_latin": "Ihosfani dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Ihosfani dhooni"
+        ]
+      },
+      "dhivehi_name": "ޅޮސްފަނި ދޫނި"
+    },
+    "location": {
+      "text": "Historical sighting: Gan, Addu Atoll Three birds reported from 10 January to 31 March 1959.",
+      "source": "Anderson & Shimal (2020), PDF p. 17",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=17"
+    }
+  },
+  "Microcarbo niger": {
+    "name": {
+      "dhivehi_latin": "Kuda feena dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kuda feena dhooni"
+        ]
+      },
+      "dhivehi_name": "ކުޑަ ފީނާ ދޫނި"
+    }
+  },
+  "Motacilla cinerea": {
+    "name": {
+      "dhivehi_latin": "Alhi fenfoa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Alhi fenfoa dhooni"
+        ]
+      },
+      "dhivehi_name": "އަޅި ފެންފޮއި ދޫނި"
+    },
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Two separate reports, one in November and one in December.",
+      "source": "Ash & Shafeeg (1995), PDF p. 12",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=12"
+    }
+  },
+  "Numenius arquata": {
+    "name": {
+      "dhivehi_latin": "Bodu bulhithunbi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bodu bulhithunbi"
+        ]
+      },
+      "dhivehi_name": "ބޮޑު ބުޅިތުންބި"
+    }
+  },
+  "Numenius phaeopus": {
+    "name": {
+      "dhivehi_latin": "Bulhithun'bi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bulhithun'bi"
+        ]
+      },
+      "dhivehi_name": "ބުޅިތުންބި"
+    }
+  },
+  "Nycticorax nycticorax": {
+    "name": {
+      "dhivehi_latin": "Raabondhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Raabondhi"
+        ]
+      },
+      "dhivehi_name": "ރާބޮނދި"
+    }
+  },
+  "Oceanites oceanicus": {
+    "name": {
+      "dhivehi_latin": "Kandu Kanbaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kandu Kanbaa"
+        ]
+      },
+      "dhivehi_name": "ކަނޑު ކަނބާ"
+    },
+    "location": {
+      "text": "Offshore sighting: Off Faafu Atoll One flew south on 16 November 1993. The survey reports the species more generally in surrounding seas April to October.",
+      "source": "Ash & Shafeeg (1995), PDF p. 11",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=11"
+    }
+  },
+  "Onychoprion anaethetus": {
+    "name": {
+      "dhivehi_latin": "Vaali",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Vaali"
+        ]
+      },
+      "dhivehi_name": "ވާލި"
+    }
+  },
+  "Onychoprion fuscatus": {
+    "name": {
+      "dhivehi_latin": "Beyn'dhu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Beyn'dhu"
+        ]
+      },
+      "dhivehi_name": "ބޭންދު"
+    }
+  },
+  "Pandion haliaetus": {
+    "name": {
+      "dhivehi_latin": "Keyolhu baazu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Keyolhu baazu"
+        ]
+      },
+      "dhivehi_name": "ކެޔޮޅު ބާޒު"
+    }
+  },
+  "Passer domesticus": {
+    "name": {
+      "dhivehi_latin": "Kurulla dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kurulla dhooni"
+        ]
+      },
+      "dhivehi_name": "ކުރުއްލަ ދޫނި"
+    }
+  },
+  "Pelecanus philippensis": {
+    "name": {
+      "dhivehi_latin": "Alhi girun'baa dhooni/ Girun'baa Dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Alhi girun'baa dhooni",
+          "Girun'baa Dhooni"
+        ]
+      },
+      "dhivehi_name": "އަޅި ގިރުނބާ ދޫނި / ގިރުނބާ ދޫނި"
+    },
+    "location": {
+      "text": "Published records: Guraidhoo, Thaa Atoll; Thuladhoo, Baa Atoll; Dhiffushi, North Malé Atoll Records in 1962, January 2001 and March 2008, respectively. The latter two were captured birds.",
+      "source": "Anderson & Shimal (2020), PDF p. 15",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=15"
+    }
+  },
+  "Phaethon lepturus": {
+    "name": {
+      "dhivehi_latin": "Dhandifulhu Dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhandifulhu Dhooni"
+        ]
+      },
+      "dhivehi_name": "ދަނޑިފުޅު ދޫނި"
+    }
+  },
+  "Platalea leucorodia": {
+    "name": {
+      "dhivehi_latin": "Dheyfaiy dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dheyfaiy dhooni"
+        ]
+      },
+      "dhivehi_name": "ދޭފަތި ދޫނި"
+    },
+    "location": {
+      "text": "Locally caught captives: Hithadhoo, Laamu Atoll; Baarah, Haa Alifu Atoll; Vaavu Atoll The first two sites have photographs of locally caught birds from 2014 and 2015. Older reports refer to Vaavu.",
+      "source": "Anderson & Shimal (2020), PDF p. 16",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=16"
+    }
+  },
+  "Plegadis falcinellus": {
+    "name": {
+      "dhivehi_latin": "Kalhu Bulhithun'bi/ Kalhu bulhithumbi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kalhu Bulhithun'bi",
+          "Kalhu bulhithumbi"
+        ]
+      },
+      "dhivehi_name": "ކަޅު ބުޅިތުންބި / ކަޅު ބުޅިތުންބި"
+    }
+  },
+  "Pluvialis fulva": {
+    "name": {
+      "dhivehi_latin": "Bileymaa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bileymaa dhooni"
+        ]
+      },
+      "dhivehi_name": "ބިލެތްމާ ދޫނި"
+    }
+  },
+  "Pluvialis squatarola": {
+    "name": {
+      "dhivehi_latin": "Alaka",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Alaka"
+        ]
+      },
+      "dhivehi_name": "އަލަކަ"
+    }
+  },
+  "Psittacula krameri": {
+    "name": {
+      "dhivehi_latin": "Guraa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Guraa"
+        ]
+      },
+      "dhivehi_name": "ގުރާ"
+    }
+  },
+  "Riparia riparia": {
+    "name": {
+      "dhivehi_latin": "Forikey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Forikey"
+        ]
+      },
+      "dhivehi_name": "ފޮރިކޭ"
+    }
+  },
+  "Spatula clypeata": {
+    "name": {
+      "dhivehi_latin": "Samsaa reyru",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Samsaa reyru"
+        ]
+      },
+      "dhivehi_name": "ސަމްސާ ރޭރު"
+    }
+  },
+  "Spatula querquedula": {
+    "name": {
+      "dhivehi_latin": "Kunburu reyru",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kunburu reyru"
+        ]
+      },
+      "dhivehi_name": "ކުންބުރު ރޭރު"
+    }
+  },
+  "Sterna dougallii": {
+    "name": {
+      "dhivehi_latin": "Valla",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Valla"
+        ]
+      },
+      "dhivehi_name": "ވައްލަ"
+    }
+  },
+  "Sterna hirundo": {
+    "name": {
+      "dhivehi_latin": "Valla",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Valla"
+        ]
+      },
+      "dhivehi_name": "ވައްލަ"
+    }
+  },
+  "Sterna sumatrana": {
+    "name": {
+      "dhivehi_latin": "Kirudhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kirudhooni"
+        ]
+      },
+      "dhivehi_name": "ކިރުދޫނި"
+    }
+  },
+  "Sula dactylatra": {
+    "name": {
+      "dhivehi_latin": "Hudhu maadhooni/ Hudhumaa Dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Hudhu maadhooni",
+          "Hudhumaa Dhooni"
+        ]
+      },
+      "dhivehi_name": "ހުދު މާދޫނި / ހުދު މާދޫނި"
+    }
+  },
+  "Sula leucogaster": {
+    "name": {
+      "dhivehi_latin": "Kalhu maadhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kalhu maadhooni"
+        ]
+      },
+      "dhivehi_name": "ކަޅު މާދޫނި"
+    }
+  },
+  "Sula sula": {
+    "name": {
+      "dhivehi_latin": "Rathafai maadhooni/ Maa Dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Rathafai maadhooni",
+          "Maa Dhooni"
+        ]
+      },
+      "dhivehi_name": "ރަތަފައި މާދޫނި / މާދޫނި"
+    }
+  },
+  "Thalasseus bengalensis": {
+    "name": {
+      "dhivehi_latin": "Ainmathi gaadhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Ainmathi gaadhooni"
+        ]
+      },
+      "dhivehi_name": "އައިންމަތީ ގާދޫނި"
+    }
+  },
+  "Thalasseus bergii": {
+    "name": {
+      "dhivehi_latin": "Bodu gaadhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bodu gaadhooni"
+        ]
+      },
+      "dhivehi_name": "ބޮޑު ގާދޫނި"
+    }
+  },
+  "Tringa nebularia": {
+    "name": {
+      "dhivehi_latin": "Chonchon ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Chonchon ilolhi"
+        ]
+      },
+      "dhivehi_name": "ޗޮންޗޮން އިލޮޅި"
+    }
+  },
+  "Tringa stagnatilis": {
+    "name": {
+      "dhivehi_latin": "Furehdhi Ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Furehdhi Ilolhi"
+        ]
+      },
+      "dhivehi_name": "ފުރެހި އިލޮޅި"
+    }
+  },
+  "Anhinga melanogaster": {
+    "location": {
+      "text": "Photographed sightings: Vaavu Atoll; Vadinolhu, Laamu Atoll Single birds photographed in 2009 and on 29 December 2016, respectively.",
+      "source": "Anderson & Shimal (2020), PDF p. 15",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=15"
+    },
+    "name": {
+      "dhivehi_latin": "Dhigu feeni dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhigu feeni dhooni"
+        ]
+      },
+      "dhivehi_name": "ދިގުފީނި ދޫނި"
+    }
+  },
+  "Ardenna grisea": {
+    "location": {
+      "text": "Offshore sightings: Off Kaashidhoo, Dhiffushi Muli and Meerufenfushi Three published sight records from April 2003 and 2016, with coordinates in the paper. The birds were described in detail without photographs.",
+      "source": "Anderson et al. (2016), PDF p. 1",
+      "url": "https://www.stuartthomasecology.co.uk/wp-content/uploads/2017/03/Maldives-seabirds.pdf#page=1"
+    },
+    "name": {
+      "dhivehi_latin": "Hoagulhaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Hoagulhaa"
+        ]
+      },
+      "dhivehi_name": "ހޯގުޅާ"
+    }
+  },
+  "Ardenna tenuirostris": {
+    "location": {
+      "text": "Offshore sighting: East of Shaviyani Atoll, 6°25′N 73°15′E Single bird at sea on 12 November 2003, reported under Puffinus tenuirostris.",
+      "source": "Anderson (2007), PDF p. 7",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c20fa06aa4a99cdd8d72c83/1545665031224/Anderson-Maldives.pdf#page=7"
+    },
+    "name": {
+      "dhivehi_latin": "Hoagulhaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Hoagulhaa"
+        ]
+      },
+      "dhivehi_name": "ހޯގުޅާ"
+    }
+  },
+  "Artamus fuscus": {
+    "location": {
+      "text": "Published sighting: Lhosalafushi, Lhaviyani Atoll Juvenile seen on 6 November 2003. The previous day's sighting over nearby Lohi was tentative.",
+      "source": "Anderson (2007), PDF p. 8",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c20fa06aa4a99cdd8d72c83/1545665031224/Anderson-Maldives.pdf#page=8"
+    },
+    "name": {
+      "dhivehi_latin": "Alhi Jamaa'athdhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Alhi Jamaa'athdhooni"
+        ]
+      },
+      "dhivehi_name": "އަޅި އަނދުންދޫނި"
+    }
+  },
+  "Cacomantis passerinus": {
+    "location": {
+      "text": "Unconfirmed identity: No records of it found with a confirmed species identity in the sources reviewed. Anderson & Shimal discuss Grey-bellied Cuckoo as a possible identification.",
+      "source": "Anderson & Shimal (2020), PDF p. 21",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=21"
+    },
+    "location_not_found": true,
+    "name": {
+      "dhivehi_latin": "Fu'gahu guraaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Fu'gahu guraaa"
+        ]
+      },
+      "dhivehi_name": "ފުއްގަހު ގުރާ"
+    }
+  },
+  "Calidris subminuta": {
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Small numbers reported between October and February.",
+      "source": "Ash & Shafeeg (1995), PDF p. 6",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=6"
+    },
+    "name": {
+      "dhivehi_latin": "Dhonfai Ilolhi)",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhonfai Ilolhi)"
+        ]
+      },
+      "dhivehi_name": "ދޮންފަތި އިލޮޅި"
+    }
+  },
+  "Copsychus fulicatus": {
+    "location": {
+      "text": "Historical sighting: Addu Atoll One November record under Saxicoloides fulicata.",
+      "source": "Ash & Shafeeg (1995), PDF p. 11",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=11"
+    },
+    "name": {
+      "dhivehi_latin": "Hindhee Kalhudhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Hindhee Kalhudhooni"
+        ]
+      },
+      "dhivehi_name": "އިންޑިއާ ކަޅު ކޮވެލި"
+    }
+  },
+  "Cuculus micropterus": {
+    "location": {
+      "text": "Historical sighting: Vilingili, North Malé Atoll One was reported repeatedly during a February 1981 visit. The account lacks detailed identification notes.",
+      "source": "Anderson & Shimal (2020), PDF p. 9",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=9"
+    },
+    "ebird": {
+      "text": "eBird report from Vaaru Magu, Faafu Nilandhoo on 26 October 2026.",
+      "source": "eBird Maldives, screenshot row 16",
+      "url": "https://ebird.org/region/MV/bird-list"
+    },
+    "name": {
+      "dhivehi_latin": "Fu'gahu guraaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Fu'gahu guraaa"
+        ]
+      },
+      "dhivehi_name": "ފުއްގަހު ގުރާ"
+    }
+  },
+  "Dendrocygna javanica": {
+    "location": {
+      "text": "Locally caught captive: Felidhoo, Vaavu Atoll Photographed in captivity in June 2000 and reported caught in the island lagoon in April 2000.",
+      "source": "Anderson & Baldock (2001), PDF p. 1",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c1fca5d03ce64637dbcc618/1545587294122/Anderson-Maldives.pdf#page=1"
+    },
+    "name": {
+      "dhivehi_latin": "Reyru",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Reyru"
+        ]
+      },
+      "dhivehi_name": "ރޭރު"
+    }
+  },
+  "Emberiza hortulana": {
+    "location": {
+      "text": "Locally caught captive: Meedhoo, Raa Atoll, 5.45°N 72.95°E Photographed in an aviary on 7 December 2009. The owner reported catching the bird on the island several weeks earlier.",
+      "source": "Anderson et al. (2019)",
+      "url": "https://www.researchgate.net/publication/360808572_First_records_of_birds_for_the_Maldives"
+    },
+    "name": {
+      "dhivehi_latin": "Ortolan Bunting",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Ortolan Bunting"
+        ]
+      },
+      "dhivehi_name": "އޯޓޮލަން ބަންޓިންގ"
+    }
+  },
+  "Falco peregrinus": {
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Five autumn or winter records attributed to Peregrine in the historical account. Two December birds have also been called Eleonora's Falcon.",
+      "source": "Ash & Shafeeg (1995), PDF p. 9",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=9"
+    },
+    "name": {
+      "dhivehi_latin": "Bodu surumuthi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bodu surumuthi"
+        ]
+      },
+      "dhivehi_name": "ބޮޑު ސުރުމުތި"
+    }
+  },
+  "Glareola pratincola": {
+    "location": {
+      "text": "Published sighting: Gan airfield, Addu Atoll Immature bird observed on 8 and 9 September 2001. Earlier reports may refer to Oriental Pratincole.",
+      "source": "Anderson (2007), PDF p. 3",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c20fa06aa4a99cdd8d72c83/1545665031224/Anderson-Maldives.pdf#page=3"
+    },
+    "name": {
+      "dhivehi_latin": "Karufah Laeboo",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Karufah Laeboo"
+        ]
+      },
+      "dhivehi_name": "ކަރުފަޅި ކަނޑުދޫނި"
+    }
+  },
+  "Haematopus ostralegus": {
+    "location": {
+      "text": "Locally caught captive: Laamu Atoll A caged bird was documented on 12 November 1993 and reported to have been caught locally.",
+      "source": "Ash & Shafeeg (1995), PDF p. 6",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=6"
+    },
+    "name": {
+      "dhivehi_latin": "Ilolhi Koshaa",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Ilolhi Koshaa"
+        ]
+      },
+      "dhivehi_name": "ޔުރޭޝިއަން އިސްޓަރުކައްޗާ"
+    }
+  },
+  "Hydrobates leucorhous": {
+    "location": {
+      "text": "Offshore sighting: Off Kelaa, Haa Alifu Atoll Sight record on 11 April 1998. Anderson & Shimal retain it on the national list and note that it lacks photographic support.",
+      "source": "Anderson & Baldock (2001), PDF p. 5",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c1fca5d03ce64637dbcc618/1545587294122/Anderson-Maldives.pdf#page=5"
+    },
+    "name": {
+      "dhivehi_latin": "Kandu kan'baa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kandu kan'baa"
+        ]
+      },
+      "dhivehi_name": "ކަނޑު ކަނބާ"
+    }
+  },
+  "Lanius schach": {
+    "location": {
+      "text": "Published sighting: Malé Single bird observed on 17 April 1999.",
+      "source": "Anderson & Baldock (2001), PDF p. 6",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c1fca5d03ce64637dbcc618/1545587294122/Anderson-Maldives.pdf#page=6"
+    },
+    "name": {
+      "dhivehi_latin": "Nagoodigu Kudakolhedhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Nagoodigu Kudakolhedhooni"
+        ]
+      },
+      "dhivehi_name": "ދިގުނިގޫ ސަންގުލުބޯ"
+    }
+  },
+  "Locustella naevia": {
+    "location": {
+      "text": "Photographic identification: Kuda Watteru, North Malé Atoll, 4°16′N 73°22′E The authors reviewed a photo previously attributed to Pallas's Grasshopper Warbler and identified it as Common Grasshopper Warbler.",
+      "source": "Anderson & Shimal (2020), PDF p. 18",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=18"
+    },
+    "name": {
+      "dhivehi_latin": "Kurafi Fonidhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Kurafi Fonidhooni"
+        ]
+      },
+      "dhivehi_name": "ގޮއްވިލާ ވިދިދޫނި"
+    }
+  },
+  "Motacilla citreola": {
+    "location": {
+      "text": "Published sighting: Lohifushi, North Malé Atoll A male was identified on 19 January 1999.",
+      "source": "Anderson (2007), PDF p. 9",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c20fa06aa4a99cdd8d72c83/1545665031224/Anderson-Maldives.pdf#page=9"
+    },
+    "name": {
+      "dhivehi_latin": "Reen'dhoo fenfoa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Reen'dhoo fenfoa dhooni"
+        ]
+      },
+      "dhivehi_name": "ރީނދޫ ފެންފޮއި ދޫނި"
+    }
+  },
+  "Oenanthe oenanthe": {
+    "location": {
+      "text": "Historical sighting: Addu Atoll One October report.",
+      "source": "Ash & Shafeeg (1995), PDF p. 11",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=11"
+    },
+    "ebird": {
+      "text": "eBird report from Nilandhoo Airport on 30 October 2026.",
+      "source": "eBird Maldives, screenshot row 13",
+      "url": "https://ebird.org/region/MV/bird-list"
+    },
+    "name": {
+      "dhivehi_latin": "Uthuru Tholhidhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Uthuru Tholhidhooni"
+        ]
+      },
+      "dhivehi_name": "އުތުރު ބުޅިދޫނި"
+    }
+  },
+  "Oenanthe pleschanka": {
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Six historical records between October and December.",
+      "source": "Ash & Shafeeg (1995), PDF p. 11",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=11"
+    },
+    "name": {
+      "dhivehi_latin": "Kalhaihudhu Tholhidhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Kalhaihudhu Tholhidhooni"
+        ]
+      },
+      "dhivehi_name": "ދެކުލަ ބުޅިދޫނި"
+    }
+  },
+  "Oriolus kundoo": {
+    "location": {
+      "text": "Photographed record: Hurasdhoo, South Ari Atoll, 3°40′N 72°47′E Photographs confirmed identification on 22 September 2010. Two earlier Gan records remain uncertain at species level.",
+      "source": "Anderson & Shimal (2020), PDF p. 17",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=17"
+    },
+    "name": {
+      "dhivehi_latin": "Hindhee Randhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Hindhee Randhooni"
+        ]
+      },
+      "dhivehi_name": "އިންޑިއާ ރަން ކޮވެލި"
+    }
+  },
+  "Papasula abbotti": {
+    "location": {
+      "text": "Photographed offshore sighting: Veimandhoo Channel between Thaa and Laamu atolls, 2.167°N 73.317°E One bird photographed on 6 October 2014.",
+      "source": "Anderson et al. (2016), PDF p. 2",
+      "url": "https://www.stuartthomasecology.co.uk/wp-content/uploads/2017/03/Maldives-seabirds.pdf#page=2"
+    },
+    "name": {
+      "dhivehi_latin": "Maadhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Maadhooni"
+        ]
+      },
+      "dhivehi_name": "މާދޫނި"
+    }
+  },
+  "Pelagodroma marina": {
+    "location": {
+      "text": "Historical record: Addu Atoll A bird was found dead in July. A separate record in the same account was offshore in August 1994.",
+      "source": "Ash & Shafeeg (1995), PDF p. 11",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=11"
+    },
+    "name": {
+      "dhivehi_latin": "Kan'du kabaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kan'du kabaa"
+        ]
+      },
+      "dhivehi_name": "ކަނޑު ކަނބާ"
+    }
+  },
+  "Pelecanus onocrotalus": {
+    "location": {
+      "text": "Photographed record: Hinnavaru, Lhaviyani Atoll One bird photographed in 1974. Anderson & Shimal correct the earlier atoll attribution.",
+      "source": "Anderson & Shimal (2020), PDF p. 15",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=15"
+    },
+    "name": {
+      "dhivehi_latin": "Hudhu girunbaa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Hudhu girunbaa dhooni"
+        ]
+      },
+      "dhivehi_name": "ހުދު ގިރުނބާ ދޫނި"
+    }
+  },
+  "Stercorarius antarcticus": {
+    "location": {
+      "text": "Offshore sightings: Off Lhaviyani Atoll; off Vaavu Atoll Wild observations on 6 November 2003 at 5°32′N 73°36′E and 20 April 2006 at 3°31′N 73°45′E.",
+      "source": "Anderson (2007), PDF p. 3",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c20fa06aa4a99cdd8d72c83/1545665031224/Anderson-Maldives.pdf#page=3"
+    },
+    "name": {
+      "dhivehi_latin": "Kukulhu maadhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kukulhu maadhooni"
+        ]
+      },
+      "dhivehi_name": "ކުކުޅު މާދޫނި"
+    }
+  },
+  "Stercorarius longicaudus": {
+    "location": {
+      "text": "Offshore sightings: Off South Malé Atoll; Watteru Kandu between Vaavu and Meemu atolls Recorded on 16 April 2005 at 3°48′N 73°36′E and 21 April 2006 at 3°12′N 73°38′E.",
+      "source": "Anderson (2007), PDF p. 4",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c20fa06aa4a99cdd8d72c83/1545665031224/Anderson-Maldives.pdf#page=4"
+    },
+    "name": {
+      "dhivehi_latin": "Nagoodigu Kandubaazu",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Nagoodigu Kandubaazu"
+        ]
+      },
+      "dhivehi_name": "ދިގުނިގޫ ޖޭގަރ"
+    }
+  },
+  "Stercorarius maccormicki": {
+    "location": {
+      "text": "Regional distribution only: Maldives offshore waters Anderson & Shimal review identified South Polar Skuas and note tracking near Maldivian waters. No specific sighting site is established in that account.",
+      "source": "Anderson & Shimal (2020), PDF p. 11",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=11"
+    },
+    "location_not_found": true,
+    "name": {
+      "dhivehi_latin": "Kukulhu maadhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kukulhu maadhooni"
+        ]
+      },
+      "dhivehi_name": "ކުކުޅު މާދޫނި"
+    }
+  },
+  "Streptopelia orientalis": {
+    "location": {
+      "text": "Historical sightings: Addu Atoll Published records in September and October.",
+      "source": "Ash & Shafeeg (1995), PDF p. 4",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=4"
+    },
+    "ebird": {
+      "text": "eBird report (exotic, provisional) from Faafu Nilandhoo on 7 February 2026.",
+      "source": "eBird Maldives, screenshot row 136",
+      "url": "https://ebird.org/region/MV/bird-list"
+    },
+    "name": {
+      "dhivehi_latin": "Kotharu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kotharu"
+        ]
+      },
+      "dhivehi_name": "ކޮތަރު"
+    }
+  },
+  "Streptopelia turtur": {
+    "location": {
+      "text": "Locally caught captive: Vaavu Atoll One captured bird was photographed in 1981.",
+      "source": "Ash & Shafeeg (1995), PDF p. 4",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=4"
+    },
+    "name": {
+      "dhivehi_latin": "Kotharu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kotharu"
+        ]
+      },
+      "dhivehi_name": "ކޮތަރު"
+    }
+  },
+  "Sturnus vulgaris": {
+    "location": {
+      "text": "Historical sighting: Addu Atoll Single bird observed on 22 October 1975. An earlier report near Minicoy falls outside Maldivian waters.",
+      "source": "Anderson & Shimal (2020), PDF p. 19",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=19"
+    },
+    "name": {
+      "dhivehi_latin": "Aadaige Irudhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Aadaige Irudhooni"
+        ]
+      },
+      "dhivehi_name": "އާދައިގެ ހުވަނދުދޫނި"
+    }
+  },
+  "Sylvia borin": {
+    "location": {
+      "text": "Photographed record: Malé Photographed on 3 October 2014. Anderson & Shimal corrected an earlier identification as Icterine Warbler.",
+      "source": "Anderson & Shimal (2020), PDF p. 19",
+      "url": "https://indianbirds.in/pdfs/IB_Mono3_Anderson_Shimal_Maldives.pdf#page=19"
+    },
+    "name": {
+      "dhivehi_latin": "Bageechaa Fonidhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Bageechaa Fonidhooni"
+        ]
+      },
+      "dhivehi_name": "ބަގީޗާ ވިދިދޫނި"
+    }
+  },
+  "Terpsiphone paradisi": {
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Two historical reports in October and November under the older Asian Paradise-Flycatcher name. Exact identity after taxonomic splits was not reassessed here.",
+      "source": "Ash & Shafeeg (1995), PDF p. 11",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=11"
+    },
+    "name": {
+      "dhivehi_latin": "Raadha Dhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Raadha Dhooni"
+        ]
+      },
+      "dhivehi_name": "ރަންދޮނި / ސުވަރުގޭ މެހިހިފާދޫނި"
+    }
+  },
+  "Thinornis dubius": {
+    "location": {
+      "text": "Historical sightings: Gan, Addu Atoll Small numbers reported from November to February under Charadrius dubius jerdoni.",
+      "source": "Ash & Shafeeg (1995), PDF p. 6",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=6"
+    },
+    "name": {
+      "dhivehi_latin": "Bon'dana",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bon'dana"
+        ]
+      },
+      "dhivehi_name": "ބޮނޑަނަ"
+    }
+  },
+  "Threskiornis melanocephalus": {
+    "location": {
+      "text": "Locally caught captive: Hithadhoo, Laamu Atoll Photographed in captivity on 5 September 2014. The owner reported catching it in the island mangroves. The paper gives 1.80°N 73.38°E for the island observation.",
+      "source": "Anderson et al. (2019)",
+      "url": "https://www.researchgate.net/publication/360808572_First_records_of_birds_for_the_Maldives"
+    },
+    "name": {
+      "dhivehi_latin": "Boakalhu bulhithunbi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Boakalhu bulhithunbi"
+        ]
+      },
+      "dhivehi_name": "ބޯކަޅު ބުޅިތުންބި"
+    }
+  },
+  "Tringa erythropus": {
+    "location": {
+      "text": "Published sighting: Veyvah, Lhaviyani Atoll Single bird observed on the beach on 17 February 1999.",
+      "source": "Anderson & Baldock (2001), PDF p. 2",
+      "url": "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c1fca5d03ce64637dbcc618/1545587294122/Anderson-Maldives.pdf#page=2"
+    },
+    "name": {
+      "dhivehi_name": "ތިކިޖެހި ރަތްފައި އިލޮޅި",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Turdus obscurus": {
+    "location": {
+      "text": "Locally caught captive: Musaru, Meemu Atoll A bird captured in 1983 was photographed.",
+      "source": "Ash & Shafeeg (1995), PDF p. 11",
+      "url": "https://www.orientalbirdclub.org/s/Ash-Maldives.pdf#page=11"
+    },
+    "name": {
+      "dhivehi_latin": "Bumahuri Kokaa",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Bumahuri Kokaa"
+        ]
+      },
+      "dhivehi_name": "ބުމަފަޅި ތުރާސް"
+    }
+  },
+  "Oenanthe deserti": {
+    "ebird": {
+      "text": "eBird report from Kuda Rah, Faafu Nilandhoo on 5 December 2025.",
+      "source": "eBird Maldives, screenshot row 72",
+      "url": "https://ebird.org/region/MV/bird-list"
+    },
+    "name": {
+      "dhivehi_latin": "Saharaa Tholhidhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Saharaa Tholhidhooni"
+        ]
+      },
+      "dhivehi_name": "ސަހަރާ ބުޅިދޫނި"
+    }
+  },
+  "Tachyspiza badia": {
+    "ebird": {
+      "text": "eBird report from Ellaidhoo, Alif on 27 February 2005.",
+      "source": "eBird Maldives, screenshot row 130",
+      "url": "https://ebird.org/region/MV/bird-list"
+    },
+    "name": {
+      "dhivehi_name": "ޝިކްރާ",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Amaurornis phoenicurus": {
+    "name": {
+      "dhivehi_latin": "Kan'bili",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kan'bili"
+        ]
+      },
+      "dhivehi_name": "ކަނބިލި"
+    }
+  },
+  "Calidris alba": {
+    "name": {
+      "dhivehi_latin": "Raa-beburi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Raa-beburi"
+        ]
+      },
+      "dhivehi_name": "ރާބެބުރި"
+    }
+  },
+  "Calidris alpina": {
+    "name": {
+      "dhivehi_latin": "Kirru bondun",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kirru bondun"
+        ]
+      },
+      "dhivehi_name": "ކިރު ބޮނޑުން"
+    }
+  },
+  "Calidris temminckii": {
+    "name": {
+      "dhivehi_latin": "Vai ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Vai ilolhi"
+        ]
+      },
+      "dhivehi_name": "ވައި އިލޮޅި"
+    }
+  },
+  "Clamator coromandus": {
+    "location_not_found": true,
+    "name": {
+      "dhivehi_latin": "Fu' gahu Guraa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Fu' gahu Guraa"
+        ]
+      },
+      "dhivehi_name": "ފުއްގަހު ގުރާ"
+    }
+  },
+  "Phalacrocorax fuscicollis": {
+    "location_not_found": true,
+    "name": {
+      "dhivehi_latin": "Feenaa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Feenaa dhooni"
+        ]
+      },
+      "dhivehi_name": "ފީނާ ދޫނި"
+    }
+  },
+  "Limosa lapponica": {
+    "name": {
+      "dhivehi_latin": "Ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Ilolhi"
+        ]
+      },
+      "dhivehi_name": "އިލޮޅި"
+    }
+  },
+  "Gygis candida": {
+    "name": {
+      "dhivehi_latin": "Dhon Dheeni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhon Dheeni"
+        ]
+      },
+      "dhivehi_name": "ދޮންދީނި"
+    }
+  },
+  "Merops persicus": {
+    "name": {
+      "dhivehi_latin": "Noolhosfani dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Noolhosfani dhooni"
+        ]
+      },
+      "dhivehi_name": "ނޫޅޮސްފަނި ދޫނި"
+    }
+  },
+  "Merops philippinus": {
+    "name": {
+      "dhivehi_latin": "lhosfani dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "lhosfani dhooni"
+        ]
+      },
+      "dhivehi_name": "ޅޮސްފަނި ދޫނި"
+    }
+  },
+  "Cuculus canorus": {
+    "name": {
+      "dhivehi_latin": "Fu' gahu Guraa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Fu' gahu Guraa"
+        ]
+      },
+      "dhivehi_name": "ފުއްގަހު ގުރާ"
+    }
+  },
+  "Upupa epops": {
+    "name": {
+      "dhivehi_latin": "Funaagandu dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Funaagandu dhooni"
+        ]
+      },
+      "dhivehi_name": "ފުނާގަނޑު ދޫނި"
+    }
+  },
+  "Alcedo atthis": {
+    "name": {
+      "dhivehi_latin": "Kulhi keyolhu",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kulhi keyolhu"
+        ]
+      },
+      "dhivehi_name": "ކުޅި ކެޔޮޅު"
+    }
+  },
+  "Tringa totanus": {
+    "name": {
+      "dhivehi_latin": "Rathafai Ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Rathafai Ilolhi"
+        ]
+      },
+      "dhivehi_name": "ރަތަފައި އިލޮޅި"
+    }
+  },
+  "Actitis hypoleucos": {
+    "name": {
+      "dhivehi_latin": "Fin'dhana",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Fin'dhana"
+        ]
+      },
+      "dhivehi_name": "ފިނދަނަ"
+    }
+  },
+  "Gallinago gallinago": {
+    "name": {
+      "dhivehi_latin": "Onna ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Onna ilolhi"
+        ]
+      },
+      "dhivehi_name": "އޮންނަ އިލޮޅި"
+    }
+  },
+  "Phoenicopterus roseus": {
+    "name": {
+      "dhivehi_latin": "Gudugudaa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Gudugudaa dhooni"
+        ]
+      },
+      "dhivehi_name": "ގުޑުގުޑާ ދޫނި"
+    }
+  },
+  "Sternula albifrons": {
+    "name": {
+      "dhivehi_latin": "Kuda Bon'du Dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kuda Bon'du Dhooni"
+        ]
+      },
+      "dhivehi_name": "ކުޑަ ބޮނޑު ދޫނި"
+    }
+  },
+  "Ardea intermedia": {
+    "name": {
+      "dhivehi_latin": "Laganaa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Laganaa"
+        ]
+      },
+      "dhivehi_name": "ލަގަނާ"
+    }
+  },
+  "Glareola maldivarum": {
+    "name": {
+      "dhivehi_latin": "Almalu guraa",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Almalu guraa"
+        ]
+      },
+      "dhivehi_name": "އަލްމަލު ގުރާ"
+    }
+  },
+  "Gallinago stenura": {
+    "name": {
+      "dhivehi_latin": "Dhushin ilholhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhushin ilholhi"
+        ]
+      },
+      "dhivehi_name": "ދެކުނު އިލޮޅި"
+    }
+  },
+  "Phaethon aethereus": {
+    "name": {
+      "dhivehi_latin": "Dhandifulhu dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhandifulhu dhooni"
+        ]
+      },
+      "dhivehi_name": "ދަނޑިފުޅު ދޫނި"
+    }
+  },
+  "Phaethon rubricauda": {
+    "name": {
+      "dhivehi_latin": "Dhandifulhu dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Dhandifulhu dhooni"
+        ]
+      },
+      "dhivehi_name": "ދަނޑިފުޅު ދޫނި"
+    }
+  },
+  "Asio flammeus": {
+    "name": {
+      "dhivehi_latin": "Bakamoon",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Bakamoon"
+        ]
+      },
+      "dhivehi_name": "ބަކަމޫނު"
+    }
+  },
+  "Ichthyaetus hemprichii": {
+    "name": {
+      "dhivehi_latin": "Gohoruke",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Gohoruke"
+        ]
+      },
+      "dhivehi_name": "ގޮހޮރުކޭ"
+    }
+  },
+  "Motacilla alba": {
+    "name": {
+      "dhivehi_latin": "Fenfoa dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Fenfoa dhooni"
+        ]
+      },
+      "dhivehi_name": "ފެންފޮއި ދޫނި"
+    }
+  },
+  "Hirundapus caudacutus": {
+    "name": {
+      "dhivehi_latin": "Forikey",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Forikey"
+        ]
+      },
+      "dhivehi_name": "ފޮރިކޭ"
+    }
+  },
+  "Chlidonias leucopterus": {
+    "name": {
+      "dhivehi_latin": "Kiru dhooni",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Kiru dhooni"
+        ]
+      },
+      "dhivehi_name": "ކިރުދޫނި"
+    }
+  },
+  "Tringa glareola": {
+    "name": {
+      "dhivehi_latin": "Finidhan ilolhi",
+      "dhivehi_review": {
+        "source": "Spelling supplied by the BRS creator",
+        "variants": [
+          "Finidhan ilolhi"
+        ]
+      },
+      "dhivehi_name": "ފިނިދަން އިލޮޅި"
+    }
+  },
+  "Muscicapa dauurica": {
+    "name": {
+      "dhivehi_name": "އޭޝިއާ މުށި މެހިހިފާދޫނި",
+      "dhivehi_latin": "",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Milvus migrans": {
+    "name": {
+      "dhivehi_latin": "Kalhu Kandubaazu",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Kalhu Kandubaazu"
+        ]
+      },
+      "dhivehi_name": "ކަޅު ބާޒު"
+    }
+  },
+  "Monticola solitarius": {
+    "name": {
+      "dhivehi_latin": "Noo Farukokaa",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Noo Farukokaa"
+        ]
+      },
+      "dhivehi_name": "ނޫ ހިލަދޫނި"
+    }
+  },
+  "Haliastur indus": {
+    "name": {
+      "dhivehi_latin": "Ran Baazu",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Ran Baazu"
+        ]
+      },
+      "dhivehi_name": "މުށި ބާޒު"
+    }
+  },
+  "Lanius cristatus": {
+    "name": {
+      "dhivehi_latin": "Mushi Kudakolhedhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Mushi Kudakolhedhooni"
+        ]
+      },
+      "dhivehi_name": "މުށި ސަންގުލުބޯ"
+    }
+  },
+  "Coturnix coturnix": {
+    "name": {
+      "dhivehi_name": "އާދައިގެ ކޮވެލިބޮޑު",
+      "dhivehi_latin": "",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Monticola saxatilis": {
+    "name": {
+      "dhivehi_latin": "Aadaige Farukokaa",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Aadaige Farukokaa"
+        ]
+      },
+      "dhivehi_name": "އާދައިގެ ހިލަދޫނި"
+    }
+  },
+  "Carpodacus erythrinus": {
+    "name": {
+      "dhivehi_latin": "Aadaige Finidhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Aadaige Finidhooni"
+        ]
+      },
+      "dhivehi_name": "އާދައިގެ ފިޔާތޮށި ކޮވެލި"
+    }
+  },
+  "Psilopogon haemacephalus": {
+    "name": {
+      "dhivehi_latin": "Coppersmith Barbet",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Coppersmith Barbet"
+        ]
+      },
+      "dhivehi_name": "ތަމްބާ ބާބެޓް"
+    }
+  },
+  "Cecropis daurica": {
+    "name": {
+      "dhivehi_latin": "Irumathee Rathfoolhu Baburudhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Irumathee Rathfoolhu Baburudhooni"
+        ]
+      },
+      "dhivehi_name": "އިރުމަތީ ރަތްބުރަކަށި އަބާބީލު"
+    }
+  },
+  "Coracias garrulus": {
+    "name": {
+      "dhivehi_latin": "Vilaathu Noodhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Vilaathu Noodhooni"
+        ]
+      },
+      "dhivehi_name": "ވިލާތު ނީލަގޮހޮރު"
+    }
+  },
+  "Dendronanthus indicus": {
+    "name": {
+      "dhivehi_name": "ވަލު ނިގޫތަޅުވާދޫނި",
+      "dhivehi_latin": "finoodha dhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "finoodha dhooni"
+        ]
+      }
+    }
+  },
+  "Tringa ochropus": {
+    "name": {
+      "dhivehi_latin": "Fehi Ilolhi",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Fehi Ilolhi"
+        ]
+      },
+      "dhivehi_name": "ފެހި އިލޮޅި"
+    }
+  },
+  "Coracias benghalensis": {
+    "name": {
+      "dhivehi_latin": "Hindhee Noodhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Hindhee Noodhooni"
+        ]
+      },
+      "dhivehi_name": "ނީލަގޮހޮރު"
+    }
+  },
+  "Oenanthe isabellina": {
+    "name": {
+      "dhivehi_latin": "Vili Tholhidhooni",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Vili Tholhidhooni"
+        ]
+      },
+      "dhivehi_name": "އިސަބެލިން ބުޅިދޫނި"
+    }
+  },
+  "Calidris minuta": {
+    "name": {
+      "dhivehi_latin": "Kuda Bokkuraa Ilolhi",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Kuda Bokkuraa Ilolhi"
+        ]
+      },
+      "dhivehi_name": "ކުޑަ އިލޮޅި"
+    }
+  },
+  "Nycticorax caledonicus": {
+    "name": {
+      "dhivehi_latin": "Ran Raedhunbaa",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Ran Raedhunbaa"
+        ]
+      },
+      "dhivehi_name": "ނަންކީން ރޭގަނޑު ރާބޮނދި"
+    }
+  },
+  "Stercorarius parasiticus": {
+    "name": {
+      "dhivehi_latin": "Aadhaige Kandubaazu",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator",
+        "variants": [
+          "Aadhaige Kandubaazu"
+        ]
+      },
+      "dhivehi_name": "ޕެރަސައިޓިކް ޖޭގަރ"
+    }
+  },
+  "Stercorarius pomarinus": {
+    "name": {
+      "dhivehi_name": "ޕޮމެރިން ޖޭގަރ",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Pastor roseus": {
+    "name": {
+      "dhivehi_name": "އިރުވައި ހުވަނދުދޫނި",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Calidris pugnax": {
+    "name": {
+      "dhivehi_name": "ރަފް",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Thalasseus sandvicensis": {
+    "name": {
+      "dhivehi_name": "ސޭންޑްވިޗް ގަބުޅި",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Muscicapa striata": {
+    "name": {
+      "dhivehi_name": "ތިކިޖެހި މެހިހިފާދޫނި",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Xenus cinereus": {
+    "name": {
+      "dhivehi_name": "ޓެރެކް އިލޮޅި",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Chlidonias hybrida": {
+    "name": {
+      "dhivehi_name": "މަތިމަސް ގަބުޅި",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Phylloscopus trochilus": {
+    "name": {
+      "dhivehi_name": "ވިލޯ ވިދިދޫނި",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  },
+  "Geopelia striata": {
+    "name": {
+      "dhivehi_name": "ޒެބްރާ ކޮތަރު",
+      "dhivehi_review": {
+        "source": "Thaana spelling supplied by the BRS creator"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+.runtime/
+.vendor/
+.venv/
+__pycache__/
+models/
+*.sqlite3*
+*.pt
+*.pth
+*.safetensors
+*.log
+.env

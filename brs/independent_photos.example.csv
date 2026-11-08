@@ -1,0 +1,4 @@
+path,true_label,x1,y1,x2,y2
+C:\your_photos\bird1.jpg,Acridotheres tristis,,,,
+C:\your_photos\no_bird.jpg,__NON_BIRD__,,,,
+C:\your_photos\unsupported_bird.jpg,__UNKNOWN_BIRD__,,,,

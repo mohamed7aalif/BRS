@@ -1,0 +1,905 @@
+{
+  "AFRICAN PIED HORNBILL": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Multiple hornbill morphotypes, including large yellow casque, white eye-ring pied forms, orange/red-billed and grey forms. Not a defensible one-species class.",
+    "flags": [
+      9,
+      15,
+      16,
+      87,
+      109,
+      118,
+      139,
+      146,
+      150,
+      160
+    ],
+    "screened": 178,
+    "model_id": 7,
+    "image_count": 178,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "ALBATROSS": {
+    "outcome": "retain_group",
+    "candidate": "Diomedeidae",
+    "evidence": "Multiple albatross morphotypes: yellow-headed/pink-billed, dark sooty, black-browed, and large pale pink-billed forms. Family-level label only; not one species.",
+    "flags": [
+      4,
+      10,
+      39,
+      42,
+      84,
+      112
+    ],
+    "screened": 128,
+    "model_id": 9,
+    "image_count": 128,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "ANTBIRD": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Multiple antbird-like morphotypes; additional long-tailed orange-bellied and blue-headed birds need individual review. A single species or even uniform family assignment is unsafe.",
+    "flags": [
+      17,
+      56,
+      89
+    ],
+    "screened": 144,
+    "model_id": 32,
+    "image_count": 144,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "ANTILLEAN EUPHONIA": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Blue-capped orange-bellied forms occur alongside black-headed yellow-bellied forms with distinct forehead/throat patterns. Not confined to one current Antillean taxon.",
+    "flags": [
+      1,
+      21,
+      37,
+      50,
+      61,
+      68,
+      75,
+      122
+    ],
+    "screened": 134,
+    "model_id": 33,
+    "image_count": 134,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "BANDED PITA": {
+    "outcome": "retain_complex",
+    "candidate": null,
+    "evidence": "Banded-pitta assemblage with multiple crown, breast and belly patterns. Sex/age variation and historic splits cannot be safely disentangled from these images alone.",
+    "flags": [
+      1,
+      4,
+      5,
+      18,
+      139
+    ],
+    "screened": 159,
+    "model_id": 60,
+    "image_count": 159,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "BARN OWL": {
+    "outcome": "retain_complex",
+    "candidate": "Tyto",
+    "evidence": "Heart-shaped facial disks and barn-owl body pattern throughout, but substantial light/dark variation and historical Tyto alba splits cannot be resolved without provenance. Some dark forms require closer exclusion of other Tyto species.",
+    "flags": [
+      10,
+      15,
+      78,
+      84
+    ],
+    "screened": 151,
+    "model_id": 63,
+    "image_count": 151,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "BIRD OF PARADISE": {
+    "outcome": "retain_group",
+    "candidate": "Paradisaea",
+    "evidence": "Actual birds-of-paradise, not Strelitzia plants. Maroon/brown males with yellow/white/orange flank display plumes and distinct tail/head patterns indicate multiple related forms; genus-level interpretation only.",
+    "flags": [
+      3,
+      8,
+      24,
+      38,
+      41,
+      92
+    ],
+    "screened": 145,
+    "model_id": 72,
+    "image_count": 145,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "BLACK COCKATO": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Black cockatoos include white cheek/white tail, yellow cheek/yellow tail, and red-tailed forms. Cannot assign all to Carnabys cockatoo from publisher name.",
+    "flags": [
+      1,
+      17,
+      43,
+      59,
+      71,
+      73,
+      92,
+      96
+    ],
+    "screened": 128,
+    "model_id": 76,
+    "image_count": 128,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "BLUE GROUSE": {
+    "outcome": "retain_complex",
+    "candidate": null,
+    "evidence": "Grouse assemblage shows red/purple and yellow/orange display-patch variants plus other dark spotted forms. Historical Blue Grouse split and suspected additional grouse need expert separation.",
+    "flags": [
+      7,
+      11,
+      17,
+      40,
+      83,
+      94,
+      137,
+      152
+    ],
+    "screened": 176,
+    "model_id": 99,
+    "image_count": 176,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "BLUE THROATED TOUCANET": {
+    "outcome": "retain_complex",
+    "candidate": "Aulacorhynchus",
+    "evidence": "Green toucanets include blue-throated and pale/white-throated appearances plus bill-pattern variation. Historic emerald-toucanet complex cannot be assigned one species across all photographs.",
+    "flags": [
+      1,
+      5,
+      32,
+      70,
+      75,
+      97
+    ],
+    "screened": 144,
+    "model_id": 103,
+    "image_count": 144,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "CANARY": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Domestic yellow canaries occur alongside streaked wild finches and conspicuous black-capped, black-winged goldfinch-like birds. Domestic Canary identity is not uniform.",
+    "flags": [
+      1,
+      13,
+      69,
+      101,
+      115,
+      127,
+      141
+    ],
+    "screened": 153,
+    "model_id": 125,
+    "image_count": 153,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "CASSOWARY": {
+    "outcome": "retain_group",
+    "candidate": "Casuarius",
+    "evidence": "Cassowaries are consistent at genus level, but two red-wattle and single orange-wattle morphotypes occur. Do not assign every image to Southern Cassowary.",
+    "flags": [
+      52,
+      53,
+      74,
+      75
+    ],
+    "screened": 153,
+    "model_id": 135,
+    "image_count": 153,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "CHARA DE COLLAR": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Predominantly scrub-jays, with unmistakable crested, black-necklaced, white-barred Blue Jay-like images also present. Neither Woodhouses Scrub-Jay nor Black-collared Jay is uniform across this class.",
+    "flags": [
+      14,
+      125,
+      126,
+      127,
+      128,
+      129
+    ],
+    "screened": 146,
+    "model_id": 138,
+    "image_count": 146,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "COCK OF THE ROCK": {
+    "outcome": "retain_group",
+    "candidate": "Rupicola",
+    "evidence": "Both orange, ornamented Guianan-like and red/orange grey-wing-panel Andean-like cock-of-the-rock forms occur. Genus-level class, not one species.",
+    "flags": [
+      1,
+      13,
+      123,
+      124,
+      133,
+      149
+    ],
+    "screened": 155,
+    "model_id": 152,
+    "image_count": 155,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "COCKATOO": {
+    "outcome": "retain_group",
+    "candidate": "Cacatuidae",
+    "evidence": "Multiple cockatoo forms: yellow, white, orange/red crests; corella-like birds; pink Galah-like bird. Family-level category overlaps separately named model classes.",
+    "flags": [
+      1,
+      8,
+      25,
+      35,
+      41,
+      70
+    ],
+    "screened": 159,
+    "model_id": 153,
+    "image_count": 159,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "CRESTED FIREBACK": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Blue-faced crested firebacks with white versus buff tails and differing underparts, plus red-faced non-blue-caruncled pheasants. Not a uniform modern Crested Fireback species.",
+    "flags": [
+      3,
+      7,
+      12,
+      59,
+      69,
+      84
+    ],
+    "screened": 137,
+    "model_id": 171,
+    "image_count": 137,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "CRESTED NUTHATCH": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Multiple nuthatch morphotypes with white versus rusty underparts and differing head stripes; additional chickadee/flycatcher-like birds and an orange-throated black/white warbler-like bird. Publisher Sitta carolinensis is not uniform and Crested Nuthatch is misleading.",
+    "flags": [
+      2,
+      4,
+      23,
+      27,
+      30,
+      54,
+      57,
+      141
+    ],
+    "screened": 146,
+    "model_id": 173,
+    "image_count": 146,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "CRESTED SHRIKETIT": {
+    "outcome": "retain_complex",
+    "candidate": "Falcunculus",
+    "evidence": "Crested shriketit-like black/white patterned heads, heavy bills, yellow underparts and olive backs dominate. Historical regional taxonomic splits cannot be resolved without provenance; a non-crested tit-like image needs closer review.",
+    "flags": [
+      43,
+      74,
+      75
+    ],
+    "screened": 149,
+    "model_id": 176,
+    "image_count": 149,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "CROW": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Black birds include heavy-billed shaggy-throated corvids, grey-necked forms, bare-based bills, and long-tailed pale-eyed grackle-like birds. Neither one species nor uniformly Corvus.",
+    "flags": [
+      2,
+      18,
+      19,
+      24,
+      105,
+      133,
+      150
+    ],
+    "screened": 156,
+    "model_id": 180,
+    "image_count": 156,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "FAIRY BLUEBIRD": {
+    "outcome": "retain_group",
+    "candidate": "Irena",
+    "evidence": "Fairy-bluebird-like male black/blue and female turquoise forms dominate, but Irena species and a few blue flycatcher-like images need expert exclusion. Genus-level lead only, no precise species assignment.",
+    "flags": [
+      11,
+      31,
+      105,
+      106
+    ],
+    "screened": 153,
+    "model_id": 220,
+    "image_count": 153,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "FAIRY PENGUIN": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Little-penguin-like birds dominate, but an obvious yellow-crested penguin occurs at image 66. Little-penguin split and other unusual individuals also need provenance.",
+    "flags": [
+      53,
+      66,
+      141
+    ],
+    "screened": 148,
+    "model_id": 221,
+    "image_count": 148,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "FRIGATE": {
+    "outcome": "retain_group",
+    "candidate": "Fregata",
+    "evidence": "Frigatebirds with varied sex/age and possible species patterns; no geographic provenance to establish one species. Images 20 and 102 are flying frigatebirds, confirmed by opening source image 20; they are not aircraft. Illustrations at 9,60,73 require care.",
+    "flags": [
+      9,
+      60,
+      73
+    ],
+    "screened": 152,
+    "model_id": 231,
+    "image_count": 152,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "GILDED FLICKER": {
+    "outcome": "mixed",
+    "candidate": "Colaptes",
+    "evidence": "Flickers show grey versus buff crowns, yellow versus red/orange flight feather shafts and differing moustache patterns. Red-shafted flight examples contradict a uniform Gilded Flicker assignment.",
+    "flags": [
+      26,
+      46,
+      61,
+      74,
+      76,
+      83,
+      93
+    ],
+    "screened": 133,
+    "model_id": 236,
+    "image_count": 133,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "GO AWAY BIRD": {
+    "outcome": "retain_group",
+    "candidate": "Crinifer",
+    "evidence": "Both uniformly grey and white-bellied go-away-bird morphotypes occur, with additional pale-headed dark-face variants. Broader go-away-bird group, not Grey Go-away-bird alone.",
+    "flags": [
+      1,
+      6,
+      11,
+      92
+    ],
+    "screened": 127,
+    "model_id": 238,
+    "image_count": 127,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "GREEN WINGED DOVE": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Emerald-dove forms dominate but all-green, white-headed/orange-bellied fruit-dove-like birds and a long-hackled Nicobar-pigeon-like bird are present. Not uniform Chalcophaps indica.",
+    "flags": [
+      12,
+      13,
+      21,
+      108,
+      113
+    ],
+    "screened": 148,
+    "model_id": 265,
+    "image_count": 148,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "GUINEAFOWL": {
+    "outcome": "retain_group",
+    "candidate": "Numididae",
+    "evidence": "Helmeted, vulturine and crested guineafowl morphotypes plus domestic colour forms occur. Family-level label is appropriate, not one species.",
+    "flags": [
+      3,
+      20,
+      60,
+      90
+    ],
+    "screened": 132,
+    "model_id": 272,
+    "image_count": 132,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "HOOPOES": {
+    "outcome": "retain_group",
+    "candidate": "Upupa",
+    "evidence": "Hoopoe-shaped birds with long curved bills, erectable fan crests and black/white barred wings throughout. Photographs lack provenance needed to distinguish regional species/splits confidently.",
+    "flags": [
+      2
+    ],
+    "screened": 148,
+    "model_id": 287,
+    "image_count": 148,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "KIWI": {
+    "outcome": "retain_group",
+    "candidate": "Apteryx",
+    "evidence": "Kiwi body shape and long bill throughout; brown, spotted, pale/leucistic and juvenile forms. Species cannot be uniformly assigned from appearance without provenance. Includes display/museum-like images.",
+    "flags": [
+      1,
+      13,
+      37,
+      56,
+      92
+    ],
+    "screened": 133,
+    "model_id": 320,
+    "image_count": 133,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "KOOKABURRA": {
+    "outcome": "retain_group",
+    "candidate": "Dacelo",
+    "evidence": "Kookaburras with strong dark eye-stripes and brown barred tails occur alongside pale-eyed, strongly blue-winged forms. Genus-level group includes more than Laughing Kookaburra.",
+    "flags": [
+      2,
+      9,
+      39,
+      135,
+      137
+    ],
+    "screened": 138,
+    "model_id": 322,
+    "image_count": 138,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "LOONEY BIRDS": {
+    "outcome": "exclude_nonbird",
+    "candidate": null,
+    "evidence": "All 149 reviewed images show human portraits, people or related graphics, not birds. The publisher Latin-like name is invalid for a bird. This output must never be presented as a bird identification.",
+    "flags": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "screened": 149,
+    "model_id": 332,
+    "image_count": 149,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "NORTHERN GOSHAWK": {
+    "outcome": "retain_complex",
+    "candidate": null,
+    "evidence": "Goshawk/accipiter-like assemblage with adults, juveniles and possible other raptors. Eurasian/American goshawk split and several atypical birds cannot be safely resolved from these photographs alone.",
+    "flags": [
+      6,
+      17,
+      24,
+      36,
+      58,
+      78,
+      81,
+      97
+    ],
+    "screened": 153,
+    "model_id": 359,
+    "image_count": 153,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "OYSTER CATCHER": {
+    "outcome": "retain_group",
+    "candidate": "Haematopus",
+    "evidence": "Oystercatchers throughout, predominantly brown-backed pied birds with varying iris and bill patterns; no basis to assign all to one species or country.",
+    "flags": [
+      19,
+      28,
+      37,
+      49,
+      114
+    ],
+    "screened": 196,
+    "model_id": 375,
+    "image_count": 196,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "PUFFIN": {
+    "outcome": "retain_group",
+    "candidate": "Fratercula",
+    "evidence": "Predominantly Atlantic-puffin-like birds with triangular eye marks and orange/grey bills. Image 115 is an atypical statue/illustration-like puffin; broader genus label retained until exceptions are resolved. Source image 115 was enlarged: it is a painted puffin carving, not a live-bird photo.",
+    "flags": [
+      115
+    ],
+    "screened": 158,
+    "model_id": 390,
+    "image_count": 158,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "PURPLE SWAMPHEN": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Multiple purple-swamphen head/body patterns and an atypical small-shield dark moorhen-like bird at image 62. No uniform modern Porphyrio porphyrio assignment.",
+    "flags": [
+      6,
+      38,
+      62,
+      69,
+      82
+    ],
+    "screened": 147,
+    "model_id": 395,
+    "image_count": 147,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "RED BELLIED PITTA": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Several red-bellied pitta-complex patterns plus a green black-headed pitta and another tan-breasted/blue-winged form. Historic red-bellied pitta name does not cover every image safely.",
+    "flags": [
+      15,
+      67,
+      95,
+      96,
+      97
+    ],
+    "screened": 140,
+    "model_id": 402,
+    "image_count": 140,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "ROADRUNNER": {
+    "outcome": "retain_group",
+    "candidate": "Geococcyx",
+    "evidence": "Roadrunner-like Geococcyx birds; original image 47 was opened and shows a streaked juvenile-like bird, not sufficient evidence of a mockingbird contaminant. Greater/Lesser identity is not confirmed for all images.",
+    "flags": [],
+    "screened": 153,
+    "model_id": 421,
+    "image_count": 153,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "ROYAL FLYCATCHER": {
+    "outcome": "retain_group",
+    "candidate": "Onychorhynchus",
+    "evidence": "Royal-flycatcher forms with spotted fan crests throughout. Sex/age and geographically split taxa cannot be distinguished consistently from crest colour alone.",
+    "flags": [],
+    "screened": 137,
+    "model_id": 428,
+    "image_count": 137,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "RUFOUS KINGFISHER": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Red/orange dwarf kingfishers dominate, but a green-and-rufous form, blue/green-spotted collared forms and a strongly barred kingfisher also occur. The publisher Chloroceryle inda does not describe the whole class.",
+    "flags": [
+      23,
+      38,
+      43,
+      63,
+      70,
+      94,
+      133,
+      142
+    ],
+    "screened": 149,
+    "model_id": 433,
+    "image_count": 149,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "STEAMER DUCK": {
+    "outcome": "retain_group",
+    "candidate": "Tachyeres",
+    "evidence": "Steamer-duck body/wing and bill patterns throughout, with sex and likely species differences. No reliable basis to assign all images to one of the steamer-duck species.",
+    "flags": [],
+    "screened": 153,
+    "model_id": 463,
+    "image_count": 153,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "STRIPPED MANAKIN": {
+    "outcome": "retain_complex",
+    "candidate": "Machaeropterus",
+    "evidence": "Red-capped, heavily striped manakins throughout. Colour variation alone cannot establish the modern Striped/Kinglet split; retain the historical complex.",
+    "flags": [
+      3,
+      14,
+      17,
+      47
+    ],
+    "screened": 139,
+    "model_id": 467,
+    "image_count": 139,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "TEAL DUCK": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "Multiple duck species: Eurasian/Green-winged teal types, Baikal-like face patterns, blue-winged/cinnamon/ringed types, Wood Duck-like birds (27,32), and Mallard-like birds (77,143,149). No single teal species fits this class.",
+    "flags": [
+      5,
+      10,
+      11,
+      27,
+      32,
+      77,
+      82,
+      87,
+      132,
+      143,
+      149
+    ],
+    "screened": 149,
+    "model_id": 478,
+    "image_count": 149,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "TIT MOUSE": {
+    "outcome": "mixed",
+    "candidate": "Baeolophus",
+    "evidence": "Crested titmice with black and grey crests, plus an unmistakably different black-and-white facial pattern at image 72. Broad titmouse grouping; no single species confirmed.",
+    "flags": [
+      1,
+      5,
+      72,
+      81,
+      93
+    ],
+    "screened": 147,
+    "model_id": 479,
+    "image_count": 147,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "TOUCHAN": {
+    "outcome": "retain_group",
+    "candidate": "Ramphastidae",
+    "evidence": "Multiple toucan bill, throat and breast patterns, including Toco-like, keel-billed-like and red-breasted forms. Toucan family only, not a single species.",
+    "flags": [
+      1,
+      2,
+      3,
+      16,
+      41
+    ],
+    "screened": 131,
+    "model_id": 480,
+    "image_count": 131,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "UMBRELLA BIRD": {
+    "outcome": "retain_group",
+    "candidate": "Cephalopterus",
+    "evidence": "Umbrellabirds with markedly different wattle and crest forms. Genus grouping; no single species assignment.",
+    "flags": [
+      1,
+      3,
+      8,
+      16,
+      99
+    ],
+    "screened": 148,
+    "model_id": 488,
+    "image_count": 148,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "WATTLED LAPWING": {
+    "outcome": "mixed",
+    "candidate": "Vanellus",
+    "evidence": "Predominantly yellow-wattled brown lapwings with red forehead and white crown, but also very different black breast/white belly birds (29,38,128) and black-white flanked forms (3,58). Publisher Vanellus indicus does not establish one identity.",
+    "flags": [
+      3,
+      29,
+      38,
+      58,
+      128
+    ],
+    "screened": 137,
+    "model_id": 503,
+    "image_count": 137,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "WHIMBREL": {
+    "outcome": "mixed",
+    "candidate": "Numenius",
+    "evidence": "Whimbrel-like head stripes occur alongside much longer billed plain-crowned curlew-like birds (20,43,68,92,113). Regional whimbrel taxonomy also needs provenance. Do not assign one species or its range.",
+    "flags": [
+      20,
+      43,
+      68,
+      92,
+      113,
+      115
+    ],
+    "screened": 133,
+    "model_id": 504,
+    "image_count": 133,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  },
+  "WHITE CRESTED HORNBILL": {
+    "outcome": "mixed",
+    "candidate": null,
+    "evidence": "White-crested black-bodied hornbills with barred dark tails occur alongside long shaggy white-crested, white-tailed forms and white-headed chestnut-bodied image 99. This is not uniformly African White-crested Hornbill.",
+    "flags": [
+      18,
+      21,
+      35,
+      36,
+      42,
+      70,
+      82,
+      99,
+      108
+    ],
+    "screened": 152,
+    "model_id": 508,
+    "image_count": 152,
+    "method": "Contact-sheet screening of train/validation images; not expert verification of every individual."
+  }
+}
