@@ -25,3 +25,29 @@ Open the HTTPS link on your phone. The hostname changes when the Quick Tunnel re
 For a fresh clone, install the Python dependencies described in the app guide and provision the exact detector, selected classifier checkpoint, and gated DINOv3 backbone. The expected artifact paths and checksum verification are in brs/combined_model.py and brs/inference.py. The weights and local runtime database are kept separately from Git.
 
 See [the app guide](brs/README.md) for additional details.
+
+## Stable Cloudflare Workers address
+
+The forwarding Worker is in [brs/deploy/cloudflare-worker](brs/deploy/cloudflare-worker/README.md).
+Connect this repository to Cloudflare Workers Builds with these settings:
+
+| Setting | Value |
+| --- | --- |
+| Worker name | brs |
+| Production branch | main |
+| Root directory | brs/deploy/cloudflare-worker |
+| Build command | npm test |
+| Deploy command | npx wrangler deploy |
+
+The Worker forwards the interface and API to the HTTPS Quick Tunnel configured
+in that directory's wrangler.jsonc. It validates the public origin before
+translating the upload request for Flask, preserves visitor sessions, and blocks
+public creator editing. No model runs in Cloudflare Workers.
+
+After restarting the Quick Tunnel, update vars.UPSTREAM_ORIGIN in wrangler.jsonc
+and commit to main. The connected build redeploys without changing the address
+visitors use. Keep the laptop app's --tunnel-host matched to the tunnel, not to
+the Workers hostname. Visitors must refresh after the app or session restarts.
+
+Deployment is complete only after Cloudflare shows a successful deployment and
+the actual workers.dev address passes upload and prediction checks.

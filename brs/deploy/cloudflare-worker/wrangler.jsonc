@@ -1,0 +1,9 @@
+{
+  "name": "brs",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-14",
+  "workers_dev": true,
+  "vars": {
+    "UPSTREAM_ORIGIN": "https://washington-watershed-weights-frost.trycloudflare.com"
+  }
+}
