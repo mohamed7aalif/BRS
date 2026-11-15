@@ -49,6 +49,16 @@ def create_app(runtime=None, recognizer=None, testing=False):
     attempts={}
     request_rates={}
     species_cache={"rows":all_records(database)}
+    photo_path=HERE/"guide_photos.json"
+    guide_photos=json.loads(photo_path.read_text(encoding="utf-8")) if photo_path.exists() else {}
+
+    def with_photo(record):
+        record=dict(record)
+        photo=guide_photos.get(record["class_label"])
+        # A creator's identity correction must not inherit the old identity's photo.
+        if photo and photo.get("scientific_name")==record.get("scientific_name"):
+            record["photo"]=photo
+        return record
 
     def local_creator_request():
         return testing or (
@@ -163,13 +173,13 @@ def create_app(runtime=None, recognizer=None, testing=False):
         query=request.args.get("q","").casefold()[:100]
         rows=[r for r in all_records(database) if r['class_label'] != 'LOONEY BIRDS']
         results=[r for r in rows if not query or query in " ".join(str(r.get(k) or "") for k in ("class_label","english_name","scientific_name","dhivehi_name","dhivehi_latin")).casefold()]
-        return jsonify(records=results,total=len(rows))
+        return jsonify(records=[with_photo(record) for record in results],total=len(rows))
 
     @app.get("/api/species/<int:index>")
     def species(index):
         record=get_record(database,index)
         if not record or record['class_label'] == 'LOONEY BIRDS':return jsonify(error="Species not found."),404
-        return jsonify(record)
+        return jsonify(with_photo(record))
 
     @app.put("/api/species/<int:index>")
     @owner_only

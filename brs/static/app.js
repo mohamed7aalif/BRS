@@ -11,6 +11,23 @@ function node(tag, attributes={}, ...children) {
   for (const child of children.flat()) if(child!==null && child!==undefined) result.append(child instanceof Node ? child : document.createTextNode(String(child)));
   return result;
 }
+function icon(name) {
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('class','icon');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');
+  const use=document.createElementNS('http://www.w3.org/2000/svg','use');
+  use.setAttribute('href','/static/icons.svg#'+name);svg.append(use);return svg;
+}
+function guidePhoto(record, detailed=false) {
+  const frame=node(detailed?'figure':'div',{class:detailed?'guide-photo-detail':'guide-photo'});
+  if(record.photo){
+    const image=node('img',{src:record.photo.url,alt:detailed?record.english_name+' — reference photograph':'',loading:'lazy',decoding:'async',width:record.photo.width||640,height:record.photo.height||480});
+    if(record.photo.width)image.style.maxWidth=record.photo.width+'px';
+    image.addEventListener('error',()=>frame.replaceChildren(icon('image'),node('span',{},'Photo unavailable')),{once:true});
+    frame.append(image);
+    if(detailed)frame.append(node('figcaption',{},'Reference photo · '+record.photo.credit+' · ',safeLink(record.photo.license,record.photo.license_url),' · ',safeLink('Photo source',record.photo.source_url),node('span',{class:'photo-modifications'},record.photo.modifications)));
+  }else frame.append(icon('image'),node('span',{},'Photo not available'));
+  return frame;
+}
 function safeLink(title,url) {
   try {if(new URL(url).protocol==='https:') return node('a',{href:url,target:'_blank',rel:'noopener noreferrer'},title); } catch (_) {}
   return node('span',{},title);
@@ -40,7 +57,8 @@ function busy(value,message='') {
   $('new-photo').disabled=value;
   $('clear-photo').disabled=value;
   $('manual-crop').disabled=value;
-  $('reset-selection').disabled=value;
+  $('reset-selection').disabled=value||!state.upload?.boxes.length;
+  $('reset-selection').title=state.upload?.boxes.length?'Restore the automatically suggested bird crop':'No automatic crop available. Use Draw a crop instead.';
   if(message)status(message,value?'busy':'');
 }
 function step(name) {
@@ -182,7 +200,7 @@ function renderResult(data) {
   card.append(node('span',{class:'eyebrow'},data.status==='label_only'?'BROAD TRAINING LABEL · SPECIES UNCONFIRMED':data.status==='uncertain'?'POSSIBLE MATCH · UNCERTAIN':'A POSSIBLE IDENTIFICATION'));
   if(data.status==='uncertain'||data.status==='label_only')card.append(node('div',{class:'warning-note'},data.message));
   card.append(...nameBlock(first.species),...confidenceBlock(first.confidence));
-  const actions=node('div',{class:'result-actions'},node('button',{class:'button primary',onclick:()=>openSpecies(first.id)},'Species & locations ↗'),node('button',{class:'button subtle',onclick:startCrop},'Adjust crop'));
+  const actions=node('div',{class:'result-actions'},node('button',{class:'button primary',onclick:()=>openSpecies(first.id)},'Species & locations',icon('arrow-up-right')),node('button',{class:'button subtle',onclick:startCrop},'Adjust crop'));
   card.append(actions);
   const alternatives=node('div',{class:'alternatives'},node('h3',{},'OTHER POSSIBLE MATCHES'));
   for(const item of data.predictions.slice(1))alternatives.append(node('button',{class:'alternative',onclick:()=>openSpecies(item.id)},node('span',{},item.species.english_name),node('span',{},(item.confidence*100).toFixed(1)+'%')));
@@ -206,7 +224,7 @@ async function loadCatalogue() {
     $('catalogue-count').textContent=data.records.length+' of '+data.total+' bird labels';
     $('catalogue-status').textContent=data.records.length?'':'No matching species. Try another name.';
     $('catalogue-grid').replaceChildren(...data.records.map(record=>node('button',{class:'catalogue-item',onclick:()=>openSpecies(record.id)},
-      node('small',{},String(record.id+1).padStart(3,'0')+' / FIELD GUIDE'),node('h2',{},record.english_name),node('p',{},record.scientific_name||'Scientific name awaiting review'),
+      guidePhoto(record),node('small',{},String(record.id+1).padStart(3,'0')+' / FIELD GUIDE'),node('h2',{},record.english_name),node('p',{},record.scientific_name||'Scientific name awaiting review'),
       record.scientific_status!=='verified'?node('span',{class:'review-tag'},'Identity needs review'):null)));
   }catch(error){$('catalogue-status').textContent=error.message;}
 }
@@ -216,7 +234,7 @@ async function openSpecies(id) {
     if(state.map){state.map.remove();state.map=null;}
     const detail=$('species-detail');detail.replaceChildren();
     const header=node('div',{class:'species-detail-header'},node('p',{class:'eyebrow'},'FIELD NOTES / '+String(id+1).padStart(3,'0')),...nameBlock(record));
-    detail.append(header);
+    detail.append(header,guidePhoto(record,true));
     if(record.identity_scope==='domestic_breed')detail.append(node('p',{class:'review-note'},'Domestic breed — scientific name identifies the parent species.'));
     if(record.identity_scope==='subspecies')detail.append(node('p',{class:'review-note'},'Subspecies — distribution refers to this subspecies, rather than the entire parent species.'));
     if(record.dhivehi_review){
@@ -259,7 +277,7 @@ async function loadMap(id) {
     if(!state.detail||state.detail.id!==id||$('map-region').value!==region)return;
     const emptyMaldives=region==='MV'&&data.total_records===0;
     $('map-status').replaceChildren(document.createTextNode((emptyMaldives?'No mapped Maldives records available from GBIF.':data.message)+' '));
-    if(data.source_url)$('map-status').append(safeLink('View source records ↗',data.source_url));
+    if(data.source_url)$('map-status').append(safeLink('View source records',data.source_url));
     if(!data.points.length)return;
     if(!window.L){$('map-status').append(document.createTextNode(' The map library is unavailable. Use the source link to view the records.'));return;}
     $('sightings-map').hidden=false;
@@ -268,7 +286,7 @@ async function loadMap(id) {
     const bounds=[];
     for(const p of data.points){
       bounds.push([p.lat,p.lon]);
-      const popup=node('div',{},node('strong',{},p.country||'Recorded observation'),node('p',{},'Year: '+(p.year||'Not provided')),node('p',{},p.attribution||''),safeLink('GBIF observation ↗','https://www.gbif.org/occurrence/'+p.key));
+      const popup=node('div',{},node('strong',{},p.country||'Recorded observation'),node('p',{},'Year: '+(p.year||'Not provided')),node('p',{},p.attribution||''),safeLink('GBIF observation','https://www.gbif.org/occurrence/'+p.key));
       if(p.license)popup.append(node('br'),safeLink('Record licence',p.license));
       L.circleMarker([p.lat,p.lon],{radius:4,color:'#174f40',weight:1,fillColor:'#a6bc71',fillOpacity:.75}).addTo(state.map).bindPopup(popup);
     }

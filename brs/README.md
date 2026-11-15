@@ -186,3 +186,24 @@ See [the current catalogue audit](research/CATALOGUE_634_REVIEW.md) for taxonomy
 The November 2026 name and location follow-up is stored in `research/maldives_catalogue_update.json`. On startup, the combined catalogue applies that review to records that have no creator edits. Reviewed transliterations carry their verification status. The field guide shows checklist and literature evidence separately from live GBIF maps.
 
 Legacy catalogue and photo-review documentation remains under `research/` and `../birds525/class_review/`.
+
+## Field-guide reference photos (15 November 2026)
+
+`guide_photos.json` maps the final 634 identities to local reference photos in
+`static/guide-photos/`. `ATTRIBUTION.csv` preserves the selected dataset image,
+source link, dimensions, credit and recorded rights information. Reference
+photographs illustrate source dataset labels; they are not model predictions.
+A creator identity correction hides the old photo until its mapping is updated.
+
+The guide uses 186 Maldives-collection images and 448 Birds524 images. Many
+Birds524 originals are only 224 x 224 pixels; they cannot provide genuine HD
+detail. Proportions are preserved and thumbnails are never upsampled. Original
+per-photo redistribution rights for Birds524 have not been independently
+verified; source links are supplied without inventing a photographer or licence.
+
+The optional local rebuild tool is `brs/tools/select_dataset_guide_photos.py`.
+Run it from the project root using the experiment Python environment. It needs
+the datasets locally, writes only reference assets/metadata, and performs no
+training. `research/guide_photo_overrides.json` preserves the 26 choices improved
+after generic bird-visibility screening. Restart the app after rebuilding.
+Lucide SVG icons are bundled with their licence under `static/lib/lucide/`.

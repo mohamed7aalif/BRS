@@ -1,0 +1,13 @@
+{
+  "total": 634,
+  "illustrated": 634,
+  "missing": [],
+  "dataset_sources": {
+    "Maldives collection": 184,
+    "Birds524 dataset": 450
+  },
+  "min_width": 224,
+  "max_width": 1200,
+  "note": "Source quality limits retained: 224px photos are not HD. Quality ranking does not independently verify species identity. Dataset photos are used at the creator's request; original Birds524 per-photo redistribution rights remain unverified.",
+  "visibility_replacements": 26
+}
