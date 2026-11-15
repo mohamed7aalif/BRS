@@ -24,7 +24,7 @@ function guidePhoto(record, detailed=false) {
     if(record.photo.width)image.style.maxWidth=record.photo.width+'px';
     image.addEventListener('error',()=>frame.replaceChildren(icon('image'),node('span',{},'Photo unavailable')),{once:true});
     frame.append(image);
-    if(detailed)frame.append(node('figcaption',{},'Reference photo · '+record.photo.credit+' · ',safeLink(record.photo.license,record.photo.license_url),' · ',safeLink('Photo source',record.photo.source_url),node('span',{class:'photo-modifications'},record.photo.modifications)));
+    if(detailed)frame.append(node('figcaption',{},'Reference photo · '+record.photo.credit+' · ',safeLink(record.photo.license,record.photo.license_url),' · ',safeLink('Photo source',record.photo.source_url)));
   }else frame.append(icon('image'),node('span',{},'Photo not available'));
   return frame;
 }
