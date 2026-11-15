@@ -1,0 +1,110 @@
+{
+  "total": 634,
+  "replacements": 615,
+  "retained": [
+    {
+      "english_name": "Siberian Sand Plover",
+      "scientific_name": "Anarhynchus mongolus",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Little Heron",
+      "scientific_name": "Butorides atricapilla",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Fasciated Wren",
+      "scientific_name": "Campylorhynchus fasciatus",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Banded Stilt",
+      "scientific_name": "Cladorhynchus leucocephalus",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Northern Red Bishop",
+      "scientific_name": "Euplectes franciscanus",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Altamira Yellowthroat",
+      "scientific_name": "Geothlypis flavovelata",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Enggano Hill Myna",
+      "scientific_name": "Gracula religiosa enganensis",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Ashy Storm Petrel",
+      "scientific_name": "Hydrobates homochroa",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Japanese Robin",
+      "scientific_name": "Larvivora akahige",
+      "reason": "Juvenile held in hand; existing adult reference is clearer and more representative"
+    },
+    {
+      "english_name": "Scarlet-faced Liocichla",
+      "scientific_name": "Liocichla ripponi",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Anianiau",
+      "scientific_name": "Magumma parva",
+      "reason": "Replacement remains dark/obscured; existing photo is clearer"
+    },
+    {
+      "english_name": "Brown-winged Whistling Thrush",
+      "scientific_name": "Myophonus castaneus",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Yellow-bellied Flowerpecker",
+      "scientific_name": "Pachyglossa melanozantha",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Visayan Hornbill",
+      "scientific_name": "Penelopides panini",
+      "reason": "Historical plate, not a photograph"
+    },
+    {
+      "english_name": "McKay's Bunting",
+      "scientific_name": "Plectrophenax hyperboreus",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Henderson Fruit Dove",
+      "scientific_name": "Ptilinopus insularis",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Flame Bowerbird",
+      "scientific_name": "Sericulus ardens",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Oilbird",
+      "scientific_name": "Steatornis caripensis",
+      "reason": "No candidate passed identity, licence, resolution and visibility screening."
+    },
+    {
+      "english_name": "Kakapo",
+      "scientific_name": "Strigops habroptilus",
+      "reason": "Museum specimen, not a suitable live-bird photograph"
+    }
+  ],
+  "note": "Source identifications plus generic visibility screening; not independent expert verification. Downloaded only for the field guide, not training.",
+  "sources": {
+    "GBIF / iNaturalist": 7,
+    "Wikimedia Commons": 608
+  },
+  "display_dimensions": {
+    "min_short_side": 433,
+    "max_long_side": 1600
+  }
+}

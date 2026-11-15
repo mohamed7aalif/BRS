@@ -20,11 +20,11 @@ function icon(name) {
 function guidePhoto(record, detailed=false) {
   const frame=node(detailed?'figure':'div',{class:detailed?'guide-photo-detail':'guide-photo'});
   if(record.photo){
-    const image=node('img',{src:record.photo.url,alt:detailed?record.english_name+' — reference photograph':'',loading:'lazy',decoding:'async',width:record.photo.width||640,height:record.photo.height||480});
+    const image=node('img',{src:detailed?record.photo.url:(record.photo.thumb_url||record.photo.url),alt:detailed?record.english_name+' — reference photograph':'',loading:'lazy',decoding:'async',width:record.photo.width||640,height:record.photo.height||480});
     if(record.photo.width)image.style.maxWidth=record.photo.width+'px';
     image.addEventListener('error',()=>frame.replaceChildren(icon('image'),node('span',{},'Photo unavailable')),{once:true});
-    frame.append(image);
-    if(detailed)frame.append(node('figcaption',{},'Reference photo · '+record.photo.credit+' · ',safeLink(record.photo.license,record.photo.license_url),' · ',safeLink('Photo source',record.photo.source_url)));
+    frame.append(detailed?node('a',{class:'guide-photo-open',href:record.photo.url,target:'_blank',rel:'noopener noreferrer','aria-label':'Open larger photo of '+record.english_name},image):image);
+    if(detailed)frame.append(node('figcaption',{},'Reference photo · '+record.photo.credit+' · ',safeLink(record.photo.license,record.photo.license_url),' · ',safeLink('Photo source',record.photo.source_url),record.photo.credits_url?node('span',{},' · ',node('a',{href:'/static/guide-photos/hd/PHOTO_CREDITS.html#photo-'+String(record.id).padStart(3,'0'),target:'_blank',rel:'noopener noreferrer'},'Photo credits')):null));
   }else frame.append(icon('image'),node('span',{},'Photo not available'));
   return frame;
 }

@@ -33,3 +33,6 @@
 }
 @media(max-width:360px){.nav-wrap nav{gap:20px}.guide-photo{height:110px}}
 .guide-photo-detail>img{margin-inline:auto}.guide-photo img{margin-inline:auto}
+.guide-photo-open{display:block;cursor:zoom-in}.guide-photo-detail .guide-photo-open img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin-inline:auto}
+@media(max-width:650px){.guide-photo-detail .guide-photo-open img{max-height:300px}}
+.guide-photo-detail figcaption{overflow-wrap:anywhere}

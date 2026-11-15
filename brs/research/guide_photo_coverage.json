@@ -1,13 +1,17 @@
 {
   "total": 634,
   "illustrated": 634,
+  "internet_replacements": 615,
+  "retained_dataset_photos": 19,
   "missing": [],
-  "dataset_sources": {
-    "Maldives collection": 184,
-    "Birds524 dataset": 450
+  "source_counts": {
+    "Wikimedia Commons": 608,
+    "Maldives collection": 2,
+    "GBIF / iNaturalist": 7,
+    "Birds524 dataset": 17
   },
   "min_width": 224,
-  "max_width": 1200,
-  "note": "Source quality limits retained: 224px photos are not HD. Quality ranking does not independently verify species identity. Dataset photos are used at the creator's request; original Birds524 per-photo redistribution rights remain unverified.",
-  "visibility_replacements": 26
+  "max_width": 1600,
+  "date": "2026-11-15",
+  "note": "Reference photos only. Source taxon labels plus visual suitability review are not independent expert species verification. Source credits and licence links are retained."
 }

@@ -207,3 +207,26 @@ the datasets locally, writes only reference assets/metadata, and performs no
 training. `research/guide_photo_overrides.json` preserves the 26 choices improved
 after generic bird-visibility screening. Restart the app after rebuilding.
 Lucide SVG icons are bundled with their licence under `static/lib/lucide/`.
+
+## Internet reference-photo upgrade (15 November 2026)
+
+This supersedes the earlier dataset-only field-guide illustrations: 615 entries
+now use reviewed internet photo replacements (608 Wikimedia Commons and seven
+GBIF/iNaturalist); 19 retain their previous dataset photo. All 634 entries remain
+illustrated. `research/guide_photo_internet_upgrade.json` lists the retained
+entries. No model, training split or accuracy figure changed.
+
+Larger images and 480px previews are in `static/guide-photos/hd/`. Clicking the
+detail photo opens its larger image. Photographer credits and licences appear
+in the caption; `PHOTO_CREDITS.html` records adaptation details separately.
+Original image files remain untouched. The previous manifest and review evidence
+are in `output/field_guide_photo_upgrade_20261115/` on the creator's computer.
+
+The resumable collector is `brs/tools/upgrade_guide_photos.py`; it downloads only
+explicitly reusable media and checks source identity labels, dimensions, detail,
+exposure and generic bird visibility. Review its contact sheets before using
+`--apply`. `--retry-retained` tries additional searches and previously reviewed
+catalogue synonyms; it still requires visual review. Rejected source URLs are
+recorded in `research/guide_photo_source_exclusions.json`. These checks are not
+independent expert re-identification of all species. Do not use this reference
+collection as an independent evaluation set without checking overlap first.

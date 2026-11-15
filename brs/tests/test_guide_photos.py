@@ -4,6 +4,8 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import urlparse
+from PIL import Image
 
 HERE=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(HERE))
@@ -22,6 +24,16 @@ class GuidePhotoTests(unittest.TestCase):
             self.assertTrue(photo['license_url'].startswith('https://'))
             self.assertTrue(photo['rights_status'])
             self.assertGreater(photo['width'],0)
+            if photo.get('thumb_url'):
+                self.assertTrue(photo['thumb_url'].startswith('/static/guide-photos/hd/thumbs/'))
+                with Image.open(HERE/photo['thumb_url'].lstrip('/')) as thumb:
+                    self.assertLessEqual(thumb.width,480)
+                    self.assertLessEqual(thumb.height,360)
+                with Image.open(HERE/photo['url'].lstrip('/')) as full:
+                    self.assertEqual(full.size,(photo['width'],photo['height']))
+                self.assertEqual(urlparse(photo['license_url']).hostname,'creativecommons.org')
+                self.assertTrue(photo.get('identity_evidence'))
+                self.assertTrue(photo.get('source_sha256'))
         engine=type('MetadataOnlyRecognizer',(),{'catalogue_profile':'combined634'})()
         with tempfile.TemporaryDirectory(prefix='guide_check_',dir=HERE) as temporary:
             app=create_app(temporary,engine,testing=True)
