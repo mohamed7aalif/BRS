@@ -51,3 +51,12 @@ the Workers hostname. Visitors must refresh after the app or session restarts.
 
 Deployment is complete only after Cloudflare shows a successful deployment and
 the actual workers.dev address passes upload and prediction checks.
+
+## Private full-system backup
+
+The creator can build a restorable application archive using
+`python brs/tools/package_system.py` from the complete local project.
+See [the restoration guide](brs/FULL_SYSTEM_BACKUP.md). The ZIP includes the
+selected model and a catalogue snapshot; it is a private local backup and is
+kept outside this repository. Passwords, tokens and temporary uploads are
+excluded. The source repository continues to exclude model weights.
