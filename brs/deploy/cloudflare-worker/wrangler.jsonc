@@ -5,6 +5,6 @@
   "workers_dev": true,
   "preview_urls": false,
   "vars": {
-    "UPSTREAM_ORIGIN": "https://fit-touring-overnight-remark.trycloudflare.com"
+    "UPSTREAM_ORIGIN": "https://room-inventory-viewpicture-preference.trycloudflare.com"
   }
 }
