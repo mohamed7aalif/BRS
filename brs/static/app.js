@@ -211,7 +211,7 @@ async function identify() {
   busy(true,'Checking your selected bird and estimating its species…');
   try{
     const result=await jsonRequest('/api/recognize','POST',{token:state.upload.token,box:state.selection});
-    renderResult(result);status(result.message);busy(false);
+    renderResult(result);status(result.status==='identified'?'':result.message);busy(false);
     if(window.innerWidth<650)$('result-content').scrollIntoView({behavior:'smooth',block:'start'});
   }catch(error){busy(false);status(error.message,'error');}
 }
@@ -237,7 +237,7 @@ async function openSpecies(id) {
     detail.append(header,guidePhoto(record,true));
     if(record.identity_scope==='domestic_breed')detail.append(node('p',{class:'review-note'},'Domestic breed — scientific name identifies the parent species.'));
     if(record.identity_scope==='subspecies')detail.append(node('p',{class:'review-note'},'Subspecies — distribution refers to this subspecies, rather than the entire parent species.'));
-    if(record.dhivehi_review){
+    if(record.dhivehi_review && record.dhivehi_review.source!=='Spelling supplied by the BRS creator'){
       const review=record.dhivehi_review;
       detail.append(node('p',{class:'review-note'},review.url?safeLink(review.source,review.url):review.source,review.status?' · '+review.status:'',review.note?' · '+review.note:''));
     }
