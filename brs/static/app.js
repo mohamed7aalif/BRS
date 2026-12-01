@@ -181,10 +181,9 @@ function confidenceBlock(confidence) {
     node('p',{class:'confidence-note'},'A model score, not a guarantee of accuracy. Species outside the trained list may receive incorrect confident predictions.')];
 }
 function nameBlock(record) {
-  const latin=record.dhivehi_review?.variants?.join('/ ')||record.dhivehi_latin;
   const names=node('div',{class:'dhivehi-names'});
   if(record.dhivehi_name)names.append(node('span',{class:'thaana',lang:'dv',dir:'rtl'},record.dhivehi_name));
-  if(latin||!record.dhivehi_name)names.append(node('span',{},latin||'Not found'));
+  if(!record.dhivehi_name)names.append(node('span',{},'Not found'));
   return [node('h2',{},record.english_name),node('p',{class:'scientific-name'},record.scientific_name||'Scientific identity awaiting review'),
     record.review_summary?node('p',{class:'review-note'},record.review_summary):record.scientific_status!=='verified'?node('p',{class:'review-note'},'Scientific identity needs review'):null,
     node('div',{class:'dhivehi-block'},node('span',{},'DHIVEHI NAME'),names)].filter(Boolean);
@@ -219,9 +218,11 @@ async function loadCatalogue() {
   const requestId=++catalogueRequest;
   try{
     $('catalogue-status').textContent='Opening the field guide…';
-    const data=await api('/api/species?q='+encodeURIComponent($('species-search').value));
+    const maldivesOnly=$('maldives-filter').getAttribute('aria-pressed')==='true';
+    const filter=maldivesOnly?'&region=MV':'';
+    const data=await api('/api/species?q='+encodeURIComponent($('species-search').value)+filter);
     if(requestId!==catalogueRequest)return;
-    $('catalogue-count').textContent=data.records.length+' of '+data.total+' bird labels';
+    $('catalogue-count').textContent=data.records.length+' of '+data.total+(maldivesOnly?' Maldives bird labels':' bird labels');
     $('catalogue-status').textContent=data.records.length?'':'No matching species. Try another name.';
     $('catalogue-grid').replaceChildren(...data.records.map(record=>node('button',{class:'catalogue-item',onclick:()=>openSpecies(record.id)},
       guidePhoto(record),node('small',{},String(record.id+1).padStart(3,'0')+' / FIELD GUIDE'),node('h2',{},record.english_name),node('p',{},record.scientific_name||'Scientific name awaiting review'),
@@ -237,7 +238,7 @@ async function openSpecies(id) {
     detail.append(header,guidePhoto(record,true));
     if(record.identity_scope==='domestic_breed')detail.append(node('p',{class:'review-note'},'Domestic breed — scientific name identifies the parent species.'));
     if(record.identity_scope==='subspecies')detail.append(node('p',{class:'review-note'},'Subspecies — distribution refers to this subspecies, rather than the entire parent species.'));
-    if(record.dhivehi_review && record.dhivehi_review.source!=='Spelling supplied by the BRS creator'){
+    if(record.dhivehi_review && !/spelling (?:supplied|checked) by (?:the )?(?:BRS )?creator/i.test(record.dhivehi_review.source||'')){
       const review=record.dhivehi_review;
       detail.append(node('p',{class:'review-note'},review.url?safeLink(review.source,review.url):review.source,review.status?' · '+review.status:'',review.note?' · '+review.note:''));
     }
@@ -299,13 +300,13 @@ async function loadMap(id) {
 }
 function openEditor(record) {
   $('edit-id').value=record.id;
-  for(const key of ['english_name','scientific_name','scientific_status','gbif_taxon_key','dhivehi_name','dhivehi_latin','distribution','maldives_status','notes'])$('edit-'+key).value=record[key]??'';
+  for(const key of ['english_name','scientific_name','scientific_status','gbif_taxon_key','dhivehi_name','distribution','maldives_status','notes'])$('edit-'+key).value=record[key]??'';
   $('edit-sources').value=(record.sources||[]).map(s=>s.title+' | '+s.url).join('\n');
   $('edit-status').textContent='';$('species-dialog').close();$('edit-dialog').showModal();
 }
 $('edit-form').addEventListener('submit',async event=>{
   event.preventDefault();$('edit-status').textContent='Saving…';
-  const data={};for(const key of ['english_name','scientific_name','scientific_status','dhivehi_name','dhivehi_latin','distribution','maldives_status','notes'])data[key]=$('edit-'+key).value.trim();
+  const data={};for(const key of ['english_name','scientific_name','scientific_status','dhivehi_name','distribution','maldives_status','notes'])data[key]=$('edit-'+key).value.trim();
   data.gbif_taxon_key=$('edit-gbif_taxon_key').value?Number($('edit-gbif_taxon_key').value):null;
   try{
     data.sources=$('edit-sources').value.split('\n').filter(line=>line.trim()).map(line=>{const i=line.indexOf('|');if(i<1)throw new Error('Each source needs a title, a | separator, and an HTTPS URL.');return {title:line.slice(0,i).trim(),url:line.slice(i+1).trim()};});
@@ -333,6 +334,24 @@ $('identify-button').addEventListener('click',identify);
 for(const type of ['dragenter','dragover'])$('drop-zone').addEventListener(type,event=>{event.preventDefault();$('drop-zone').classList.add('dragging');});
 for(const type of ['dragleave','drop'])$('drop-zone').addEventListener(type,event=>{event.preventDefault();$('drop-zone').classList.remove('dragging');});
 $('drop-zone').addEventListener('drop',event=>upload(event.dataTransfer.files[0]));
-let searchTimer;let catalogueRequest=0;$('species-search').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(loadCatalogue,200);});
+let searchTimer;
+let catalogueRequest=0;
+$('species-search').addEventListener('input',()=>{
+  clearTimeout(searchTimer);
+  searchTimer=setTimeout(loadCatalogue,200);
+});
+$('guide-search').addEventListener('submit',event=>{
+  event.preventDefault();
+  clearTimeout(searchTimer);
+  loadCatalogue();
+});
+$('maldives-filter').addEventListener('click',event=>{
+  const button=event.currentTarget;
+  const enabled=button.getAttribute('aria-pressed')==='true';
+  button.setAttribute('aria-pressed',String(!enabled));
+  button.textContent=enabled?'Maldives birds only':'Show all birds';
+  clearTimeout(searchTimer);
+  loadCatalogue();
+});
 window.addEventListener('hashchange',route);
 refreshSession().then(route).catch(error=>status('Could not connect to the server: '+error.message,'error'));

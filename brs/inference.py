@@ -1,4 +1,6 @@
-"""Bird localization and the existing B3 classifier. Never updates weights."""
+"""Bird localization and species inference using the selected DINOv3 classifier.
+Supports legacy checkpoints. Never updates model weights.
+"""
 import math
 import threading
 from pathlib import Path

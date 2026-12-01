@@ -172,6 +172,8 @@ def create_app(runtime=None, recognizer=None, testing=False):
     def catalogue():
         query=request.args.get("q","").casefold()[:100]
         rows=[r for r in all_records(database) if r['class_label'] != 'LOONEY BIRDS']
+        if request.args.get('region') == 'MV':
+            rows = [record for record in rows if record.get('maldives_evidence_status') == 'recorded']
         results=[r for r in rows if not query or query in " ".join(str(r.get(k) or "") for k in ("class_label","english_name","scientific_name","dhivehi_name","dhivehi_latin")).casefold()]
         return jsonify(records=[with_photo(record) for record in results],total=len(rows))
 
