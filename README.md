@@ -8,6 +8,8 @@ This repository contains the application and catalogue. The Windows demo runs th
 
 See the [BRS-2 browser prototype](brs-2/README.md) for the GitHub Pages edition with EfficientNet-B3 and both crop options.
 
+See [REQUIREMENTS.txt](REQUIREMENTS.txt) for hardware, software, and model files needed by each version.
+
 ## Run from the existing project
 
 From the Bird Recog Project root in PowerShell, start the tunnel:
