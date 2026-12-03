@@ -1,6 +1,6 @@
 # Bird Recognition System
 
-BRS identifies a bird in a photo and shows its species information, Dhivehi names, and sourced observations.
+BRS identifies a bird in a photo and shows its species information, Dhivehi names in Thaana, and sourced observations.
 
 This repository contains the application and catalogue. The Windows demo runs the Flask interface and API on the laptop. A Cloudflare Quick Tunnel forwards a temporary HTTPS address to that app. Keep both processes running while demonstrating BRS.
 
@@ -18,7 +18,13 @@ Copy the hostname printed by Cloudflare. In a second PowerShell window at the sa
 .\combined_birds\experiments\dinov3\.venv\Scripts\python.exe .\brs\app.py --tunnel-host YOUR-HOSTNAME.trycloudflare.com
 ```
 
-Open the HTTPS link on your phone. The hostname changes when the Quick Tunnel restarts. Creator sign-in is available on localhost.
+For the stable public URL, complete the Worker configuration below and open [BRS](https://brs.mohamed7aalif.workers.dev) on your phone. The hostname changes when the Quick Tunnel restarts. Creator sign-in is available on localhost.
+
+## Use the Field guide
+
+Search by typing a name or select **Maldives birds only**. Open a species
+entry to see its reference photograph, Status in the Maldives, and recorded
+sightings. Use **Creator sign in** on localhost to edit catalogue information.
 
 ## Model files
 

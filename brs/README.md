@@ -36,7 +36,7 @@ The web app reuses the existing PyTorch, Torchvision and Pillow installation.
 It uses no paid APIs or API keys. Recognition works offline once weights are
 installed. Map observations and base-map tiles require an internet connection.
 
-## Phone access
+## Phone access on the same Wi-Fi
 
 ```powershell
 .\combined_birds\experiments\dinov3\.venv\Scripts\python.exe brs/app.py --host 0.0.0.0
@@ -48,9 +48,7 @@ must remain awake and running the app. If Windows Firewall asks, allow the app
 only on your trusted private network. Do not forward this port on your router.
 Some guest Wi-Fi networks isolate devices and will prevent access.
 
-This is a local-network prototype, not a public HTTPS deployment. Public hosting
-needs a Python/PyTorch-capable server, HTTPS, and a separate deployment review.
-Sites/Cloudflare Workers cannot run this checkpoint directly.
+For public HTTPS access, use the [Cloudflare Worker and Quick Tunnel](deploy/cloudflare-worker/README.md). The Worker forwards requests to the laptop, which runs Flask and the model.
 
 ## Creator-only information editing
 
@@ -84,11 +82,11 @@ This rotates the session secret and signs out previous creator sessions.
 2. The pretrained COCO detector finds candidate birds. The suggested main bird
    is ranked by size and distance from the center, not guaranteed visibility.
 3. Confirm the highlighted bird, choose another box, or draw a manual crop.
-   Coordinate controls provide another way to select a crop.
+   **Auto Crop** restores the first suggestion when available. Coordinate controls offer another way to select a crop.
 4. The selected region is checked again for a bird. Manual cropping cannot
    bypass this gate. Multiple prominent birds or very small detections lead
    to a request for a clearer crop/photo instead of a forced identification.
-5. B3 returns three species scores. Low top confidence or a small top-two
+5. The classifier returns up to three species suggestions. Low top confidence or a small top-two
    gap produces an uncertain result, not an unconditional identification.
 
 Bird detector score thresholds are 0.35 for the whole photo and 0.25 for the
@@ -110,14 +108,24 @@ The DINOv3 test score measures classification on the grouped image split. Indepe
 `catalogue_combined634.json` holds the sourced catalogue in exact DINOv3 output order. First startup creates `.runtime/species_combined634.sqlite3`. The existing creator sign-in applies to the new catalogue. The legacy B3 profile uses its original seed and database.
 
 The model label and numeric ID cannot be edited from the interface. Editable
-fields include English/scientific names, identity-review status, verified Dhivehi
-name and transliteration, distribution description, Maldives occurrence notes,
+fields include English and scientific names, identity-review status, Thaana name, distribution description, and Status in the Maldives,
 GBIF taxon key, sources and review notes. Missing names show unavailable rather
 than invented translations. A verified scientific identity is required for maps.
 
 Creator changes are saved with an edit-history entry and do not touch model
 weights. **Export species records** downloads the current catalogue as JSON.
 Back up `.runtime/species_combined634.sqlite3` and retain the JSON export. Research seed updates refresh rows without creator edits.
+
+## Browse the Field guide
+
+Type an English, scientific, or Dhivehi name to search as you type. Select
+**Maldives birds only** to show catalogue entries with recorded Maldives
+occurrence evidence. Select **Show all birds** to reset the regional filter.
+
+**Status in the Maldives** displays Breeding resident, Seasonal visitor,
+Passage migrant, Rare visitor, Introduced, or Unknown. Checklist presence alone
+leaves the category Unknown. To enter a sourced category, use the field of the
+same name in the local creator editor and add the evidence under Sources.
 
 ## Locations and sources
 
@@ -156,7 +164,7 @@ Paths can be absolute or relative to the CSV. Do not use training/test dataset
 photos as your independent collection.
 
 ```powershell
-..\..\combined_birds\experiments\dinov3\.venv\Scripts\python.exe evaluate_photos.py --manifest 'C:\your_photos\independent.csv'
+..\combined_birds\experiments\dinov3\.venv\Scripts\python.exe evaluate_photos.py --manifest 'C:\your_photos\independent.csv'
 ```
 
 This shares the web app's detection, crop checks, thresholds and classifier. It
@@ -183,11 +191,11 @@ See `VERIFICATION.md` for real-model and browser checks carried out during creat
 
 See [the current catalogue audit](research/CATALOGUE_634_REVIEW.md) for taxonomy, Dhivehi sources, and worldwide and Maldives GBIF coverage. The audit names entries with zero qualifying Maldives records or a Dhivehi spelling still awaiting verification. `research/combined634_coverage.json` contains a row per model label.
 
-The November 2026 name and location follow-up is stored in `research/maldives_catalogue_update.json`. On startup, the combined catalogue applies that review to records that have no creator edits. Reviewed transliterations carry their verification status. The field guide shows checklist and literature evidence separately from live GBIF maps.
+The November 2026 name and location follow-up is stored in `research/maldives_catalogue_update.json`. On startup, the combined catalogue applies that review to records that have no creator edits. Stored transliterations remain in the catalogue data. The interface displays Dhivehi names in Thaana. The field guide shows checklist and literature evidence separately from live GBIF maps.
 
 Legacy catalogue and photo-review documentation remains under `research/` and `../birds525/class_review/`.
 
-## Field-guide reference photos (15 November 2026)
+## Original dataset reference photos
 
 `guide_photos.json` maps the final 634 identities to local reference photos in
 `static/guide-photos/`. `ATTRIBUTION.csv` preserves the selected dataset image,
