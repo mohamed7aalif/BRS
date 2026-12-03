@@ -229,6 +229,16 @@ async function loadCatalogue() {
       record.scientific_status!=='verified'?node('span',{class:'review-tag'},'Identity needs review'):null)));
   }catch(error){$('catalogue-status').textContent=error.message;}
 }
+function maldivesStatusLabel(value='') {
+  const status=(value||'').trim();
+  const categories=['Breeding resident','Seasonal visitor','Passage migrant','Rare visitor','Introduced','Unknown'];
+  const category=categories.find(label=>label.toLowerCase()===status.toLowerCase());
+  if(category)return category;
+  if(/\(Introduced species\)/i.test(status))return 'Introduced';
+  if(/\(Rare\/Accidental\b/i.test(status))return 'Rare visitor';
+  return 'Unknown';
+}
+
 async function openSpecies(id) {
   try{
     const record=await api('/api/species/'+id);state.detail=record;
@@ -242,7 +252,11 @@ async function openSpecies(id) {
       const review=record.dhivehi_review;
       detail.append(node('p',{class:'review-note'},review.url?safeLink(review.source,review.url):review.source,review.status?' · '+review.status:'',review.note?' · '+review.note:''));
     }
-    detail.append(node('section',{class:'detail-section'},node('h3',{},'General distribution'),node('p',{},record.distribution||'A general range has not been confirmed for this exact identity. This is a gap in the information, not evidence that the bird has no geographic range.'),node('h3',{},'Maldives status'),node('p',{},record.maldives_status||'Not yet reviewed')));
+    detail.append(node('section',{class:'detail-section'},node('h3',{},'General distribution'),node('p',{},record.distribution||'A general range has not been confirmed for this exact identity. This is a gap in the information, not evidence that the bird has no geographic range.')));
+    detail.append(node('section',{class:'detail-section'},
+      node('h3',{},'Status in the Maldives'),
+      node('p',{},maldivesStatusLabel(record.maldives_status)),
+      node('p',{class:'review-note'},'This describes the species in the Maldives. Tracking or banding evidence is needed to determine where an individual bird came from.')));
     const mapSection=node('section',{class:'detail-section'},node('h3',{},'Recorded locations'),node('p',{},'Explore published GBIF location records. These can include historical, introduced or captive individuals; they are not a native range or the location of your photo.'));
     const checklist=record.sources?.find(source=>source.title.startsWith('Avibase Maldives checklist'));
     if(checklist && record.maldives_status?.startsWith('Listed by Avibase')){
