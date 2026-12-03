@@ -1,0 +1,35 @@
+name: Publish BRS-2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - brs-2/**
+      - brs/catalogue_combined634.json
+      - brs/guide_photos.json
+      - brs/research/maldives_catalogue_update.json
+      - brs/static/**
+      - brs/templates/index.html
+      - .github/workflows/brs-2.yml
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: brs-2-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - run: python3 brs-2/build_site.py site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment

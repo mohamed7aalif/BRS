@@ -4,6 +4,8 @@ BRS identifies a bird in a photo and shows its species information, Dhivehi name
 
 This repository contains the application and catalogue. The Windows demo runs the Flask interface and API on the laptop. A Cloudflare Quick Tunnel forwards a temporary HTTPS address to that app. Keep both processes running while demonstrating BRS.
 
+See the [BRS-2 browser prototype](brs-2/README.md) for the GitHub Pages edition with EfficientNet-B3 and both crop options.
+
 ## Run from the existing project
 
 From the Bird Recog Project root in PowerShell, start the tunnel:
