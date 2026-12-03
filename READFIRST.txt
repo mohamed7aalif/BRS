@@ -1,0 +1,39 @@
+READ FIRST
+Bird Recognition System by Mohamed Aalif
+
+This repository contains two versions of my Bird Recognition System.
+
+WHERE TO START
+
+README.md
+  Start here for an overview of the project and public deployment.
+
+brs/
+  This is my original BRS application. See brs/README.md for setup and
+  usage. The Python application in brs/app.py runs bird recognition on
+  the host computer using SSDLite and the selected DINOv3 classifier.
+  It also includes the editable Field guide. Deployment instructions
+  are in brs/deploy/cloudflare-worker/README.md.
+
+brs-2/
+  This is my browser prototype. See brs-2/README.md for its setup,
+  model files and GitHub Pages deployment. Try it at
+  https://mohamed7aalif.github.io/BRS/
+
+birds525/
+  This contains files kept for compatibility with the earlier Bird525
+  prototype. Start in brs/ or brs-2/ for the current versions.
+
+WHY I ADDED BRS-2
+
+The original system needs a host computer running the Python app.
+I added BRS-2 so someone can open a link and identify a bird even
+when my laptop is off. GitHub Pages serves the website and model files,
+and the visitor's browser runs recognition on their own device.
+
+I used the trained EfficientNet-B3 classifier in BRS-2 because its
+export is smaller than the original DINOv3 model. I kept the SSDLite
+detector so visitors can still use Auto Crop or draw a crop manually.
+The first visit may take longer while the models download. BRS-2's
+Field guide uses published catalogue data. Use the original BRS for
+the local Creator notebook and database editing.

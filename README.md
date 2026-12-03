@@ -1,5 +1,7 @@
 # Bird Recognition System
 
+**Start here** [READFIRST.txt](READFIRST.txt) explains where to find each version and why I added BRS-2.
+
 BRS identifies a bird in a photo and shows its species information, Dhivehi names in Thaana, and sourced observations.
 
 This repository contains the application and catalogue. The Windows demo runs the Flask interface and API on the laptop. A Cloudflare Quick Tunnel forwards a temporary HTTPS address to that app. Keep both processes running while demonstrating BRS.
