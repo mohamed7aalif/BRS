@@ -1,0 +1,12 @@
+{
+  "candidate": "augmented_mlp",
+  "kind": "frozen",
+  "algorithm": "mlp",
+  "accuracy": 0.974191663420335,
+  "macro_f1": 0.9694394737127797,
+  "checkpoint_sha256": "1880668c32c172431f858245d3a6b13be2add9bbbbe35b64f4ae68b558a49a8c",
+  "recipe_sha256": "dfd0d2e7bb0807765e0f6244aa8c43fe8fdfc52e02f293de98f0d16eade67136",
+  "config_sha256": "f573040b9b7b7f34f396accc2e2281868a0cf6e392c1e9242df5c17393136514",
+  "excluded_incomplete": [],
+  "rule": "Highest validation top-1 fixed before final test"
+}

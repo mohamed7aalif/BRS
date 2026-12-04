@@ -11,8 +11,15 @@ repository using their own Hugging Face account.
 3. Download model.safetensors, config.json and preprocessor_config.json from that
    revision. Allow about 1.21 GB for the weights. Keep the files together.
 
-The backbone extracts image features. Running the original BRS also requires
-the trained BRS classifier, its ordered labels and associated configuration,
-and the SSDLite detector. BRS checks the hashes of its local exported model
-bundle. Keep the supplied export and its manifest together when transferring a
-working installation. See [the restoration guide](brs/FULL_SYSTEM_BACKUP.md).
+## BRS classifier and label order
+
+The repository includes the [trained classifier checkpoint](birds524_maldives/experiments/dinov3/runs/experiment_01/candidates/augmented_mlp/best.pt),
+the [634-label mapping](birds524_maldives/experiments/dinov3/runs/experiment_01/classes.json)
+and the associated experiment configuration. A Git clone includes these files
+at the paths used by the app. Keep the class order unchanged.
+
+The backbone extracts image features and the classifier predicts the species.
+The original app also needs the local DINOv3 backbone export and SSDLite
+detector. BRS checks the hashes of its local backbone export against the
+included manifest. Keep the supplied export and manifest together when
+transferring a working installation. See [the restoration guide](brs/FULL_SYSTEM_BACKUP.md).

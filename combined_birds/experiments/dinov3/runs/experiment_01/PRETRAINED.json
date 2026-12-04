@@ -1,0 +1,31 @@
+{
+  "model_id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+  "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51",
+  "hidden_size": 1024,
+  "descriptor_dimension": 2048,
+  "num_register_tokens": 4,
+  "download_and_local_export_seconds": 351.8780669999833,
+  "image_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "image_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "transformers": "4.57.1",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0"
+  },
+  "files_sha256": {
+    "config.json": "6182d07736427db081aefe8d087aafd152b2867416e99d420fef1c10a059ee84",
+    "model.safetensors": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+    "preprocessor_config.json": "1f3c061b546d632aaa164a7126ca1c565c0601d0b847bd8fa4bb941d300ff354"
+  },
+  "pretraining_overlap": "Not audited/certified. Disclose this for current benchmark scores."
+}
