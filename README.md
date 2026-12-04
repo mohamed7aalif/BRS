@@ -1,5 +1,7 @@
 # Bird Recognition System
 
+See [Download the original DINOv3 backbone](DINOV3_DOWNLOAD.md) for the official model and exact revision used in BRS.
+
 **Start here** [READFIRST.txt](READFIRST.txt) explains where to find each version and why I added BRS-2.
 
 BRS identifies a bird in a photo and shows its species information, Dhivehi names in Thaana, and sourced observations.

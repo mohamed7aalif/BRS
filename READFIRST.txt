@@ -1,4 +1,6 @@
 READ FIRST
+
+DINOV3_DOWNLOAD.md explains how to download the original DINOv3 backbone from Meta.
 Bird Recognition System by Mohamed Aalif
 
 This repository contains two versions of my Bird Recognition System.
