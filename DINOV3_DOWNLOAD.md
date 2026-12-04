@@ -19,7 +19,6 @@ and the associated experiment configuration. A Git clone includes these files
 at the paths used by the app. Keep the class order unchanged.
 
 The backbone extracts image features and the classifier predicts the species.
-The original app also needs the local DINOv3 backbone export and SSDLite
-detector. BRS checks the hashes of its local backbone export against the
+The repository also includes the [SSDLite detector weights](brs/models/ssdlite320_mobilenet_v3_large_coco-a79551df.pth). The original app needs the local DINOv3 backbone export. BRS checks the hashes of its local backbone export against the
 included manifest. Keep the supplied export and manifest together when
 transferring a working installation. See [the restoration guide](brs/FULL_SYSTEM_BACKUP.md).

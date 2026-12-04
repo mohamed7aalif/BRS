@@ -36,7 +36,7 @@ sightings. Use **Creator sign in** on localhost to edit catalogue information.
 
 ## Model files
 
-For a fresh clone, install the Python dependencies described in the app guide and provision the exact detector, selected classifier checkpoint, and gated DINOv3 backbone. The expected artifact paths and checksum verification are in brs/combined_model.py and brs/inference.py. The weights and local runtime database are kept separately from Git.
+For a fresh clone, install the Python dependencies described in the app guide and download and prepare the gated DINOv3 backbone. The repository includes the detector weights, trained classifier checkpoint and class mapping. The expected artifact paths and checksum verification are in brs/combined_model.py and brs/inference.py. The DINOv3 backbone and local runtime database are kept separately from Git.
 
 See [the app guide](brs/README.md) for additional details.
 
