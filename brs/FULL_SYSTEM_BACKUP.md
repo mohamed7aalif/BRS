@@ -1,6 +1,6 @@
 # Restore the BRS full-system archive
 
-This private backup contains the current BRS application, all field-guide photos,
+This backup contains the current BRS application, all field-guide photos,
 the current species information database, the bird detector, and the exact
 selected DINOv3 backbone and augmented MLP classifier. Its folder layout preserves
 the model paths expected by the app. The original project remains unchanged.
