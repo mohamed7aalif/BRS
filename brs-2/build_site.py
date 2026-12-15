@@ -40,8 +40,8 @@ for index, label in enumerate(config["classes"]):
 
 html = (app / "templates/index.html").read_text(encoding="utf-8")
 html = html.replace("/static/", "./static/").replace("{{ species_count }}", str(len(rows)))
-html = html.replace("Bird Recognition System (BRS)", "Bird Recognition System (BRS-2)")
-html = html.replace("<span>BRS<small>", "<span>BRS-2<small>").replace("Local prototype", "Browser prototype")
+html = html.replace("Bird Recognition System (BRS)", "Bird Recognition System (BRS)")
+html = html.replace("<span>BRS<small>", "<span>BRS<small>").replace("Local prototype", "Browser prototype")
 html = html.replace("Photos stay on this server", "Photos stay on your device")
 html = html.replace("Photos are processed on the host computer. Resized images are held in memory for up to 30 minutes, subject to capacity, and are removed when you change or clear a photo. GPS metadata is discarded. Restarting the app clears all photos.",
                     "Photos are processed in your browser. The preview stays in memory until you change or clear it, or leave the page.")
