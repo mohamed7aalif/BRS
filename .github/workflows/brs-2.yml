@@ -1,10 +1,11 @@
-name: Publish BRS-2
+name: Publish BRS-2 and BRS
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - brs-2/**
+      - 'BRS-DINO (COMPRESSED)/**'
       - brs/catalogue_combined634.json
       - brs/guide_photos.json
       - brs/research/maldives_catalogue_update.json
@@ -28,6 +29,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - run: python3 brs-2/build_site.py site
+      - run: cp -R 'BRS-DINO (COMPRESSED)' site/brs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

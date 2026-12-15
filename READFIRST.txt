@@ -3,7 +3,7 @@ READ FIRST
 DINOV3_DOWNLOAD.md explains how to download the original DINOv3 backbone from Meta.
 Bird Recognition System by Mohamed Aalif
 
-This repository contains two versions of my Bird Recognition System.
+This repository contains three versions of my Bird Recognition System.
 
 WHERE TO START
 
@@ -22,9 +22,15 @@ brs-2/
   model files and GitHub Pages deployment. Try it at
   https://mohamed7aalif.github.io/BRS/
 
+BRS-DINO (COMPRESSED)/
+  Open https://mohamed7aalif.github.io/BRS/brs/ in desktop Chrome or Edge.
+  This version runs the compressed DINOv3 classifier in your browser.
+  Choose a photo, confirm the crop and wait for the first model download
+  (about 610 MB). See USER_MANUAL.txt in this folder for instructions.
+
 birds525/
   This contains files kept for compatibility with the earlier Bird525
-  prototype. Start in brs/ or brs-2/ for the current versions.
+  prototype. See the three versions above for current use.
 
 WHY I ADDED BRS-2
 
