@@ -1,5 +1,7 @@
 # BRS-2 browser prototype
 
+[Open BRS-2 in your browser](https://mohamed7aalif.github.io/BRS/)
+
 BRS-2 runs recognition inside the visitor's browser. It uses the existing
 634-label EfficientNet-B3 checkpoint and the original SSDLite bird detector
 exported to ONNX. Both Auto Crop and manual crop are available, with a second
