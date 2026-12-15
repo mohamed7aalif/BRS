@@ -1,5 +1,7 @@
 # Bird Recognition System
 
+[Open BRS-2 in your browser](https://mohamed7aalif.github.io/BRS/)
+
 See [Download the original DINOv3 backbone](DINOV3_DOWNLOAD.md) for the official model and exact revision used in BRS.
 
 **Start here** [READFIRST.txt](READFIRST.txt) explains where to find each version and why I added BRS-2.
